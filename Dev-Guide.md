@@ -1,0 +1,77 @@
+# Developer Guide
+
+This guide contains a short tutorial on getting a local development environment up and running.
+
+## Dependency Installation
+
+### Follow the User Guide
+
+Follow the steps in the [User Guide](User-Guide.md)
+to install Git, Docker, and obtain a local copy of the codebase if you don't already have one.
+
+### Visual Studio Code
+
+We strongly suggest using Visual Studio Code (VS Code) as your IDE.
+Numerous configuration files and utilities, such as development containers,
+are already included with the repo and make setup very simple.
+
+It can be downloaded [here](https://code.visualstudio.com/download).
+
+### Remote Development Extensions
+
+The Remote Development extension pack for VS Code allows you to connect your IDE to connect to remote servers, or containers, and develop from them as if they were your local computer.
+
+It can be installed with [this quick install link](vscode:extension/ms-vscode-remote.vscode-remote-extensionpack) or downloaded via its [marketplace page](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack).
+
+## Development Containers
+
+Each service in the project has its own [development container](https://code.visualstudio.com/docs/remote/containers),
+a Docker container that describes all dependencies and startup scripts needed to run the service.
+
+The system has numerous benefits:
+
+- No need to worry about what's already installed on a developer machine (ex. Node.js or Python installed version conflicts)
+- Expedited, and largely automated, dev environment setup
+- System will be on the exact same OS in production as on any developer machine
+
+In order to open a service as a container, simply open the folder of the service, and the Remote Contaiers extension should prompt you to re-open it in a container instead.
+
+![Open In a Container Instead Prompt](https://i.imgur.com/I8lToyR.png)
+
+## Repository Guide
+
+In order to keep the entire codebase in sync as it is developed,
+we have opted to organize every service into a singular monorepo.
+
+The top level repository folder does not contain any projects on its own
+outside of various configuration files, convenience scripts, and GitHub actions.
+
+As described in the [Development Containers section](#development-containers),
+you can edit a service with its development container,
+which will automatically take care of any required dependencies for you.
+
+Next, we'll break down the role of each portion of the system,
+what technologies it uses, and why it exists.
+
+TODO embed diagram
+
+### Frontend
+
+TODO
+
+### Backend
+
+TODO
+
+### Supabase
+
+TODO
+
+### Python Runner
+
+TODO
+
+### Java Runner
+
+TODO
+
