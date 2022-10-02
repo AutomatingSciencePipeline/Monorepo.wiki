@@ -6,7 +6,7 @@ This guide contains a short tutorial on getting a local development environment 
 
 ### Follow the User Guide
 
-Follow the steps in the [User Guide](User-Guide.md)
+Follow the steps in the [User Guide](https://github.com/AutomatingSciencePipeline/Monorepo/wiki/User-Guide)
 to install Git, Docker, and obtain a local copy of the codebase if you don't already have one.
 
 ### Visual Studio Code
@@ -26,7 +26,7 @@ It can be installed with [this quick install link](vscode:extension/ms-vscode-re
 ## Development Containers
 
 Each service in the project has its own [development container](https://code.visualstudio.com/docs/remote/containers),
-a Docker container that describes all dependencies and startup scripts needed to run the service.
+a Docker container that describes all dependencies and startup scripts needed to run the service. They also come pre-loaded with a bunch of relevant Visual Studio Code extensions for that service.
 
 The system has numerous benefits:
 
@@ -38,6 +38,21 @@ In order to open a service as a container, simply open the folder of the service
 
 ![Open In a Container Instead Prompt](https://i.imgur.com/I8lToyR.png)
 
+This container should be treated as relatively disposable.
+You should keep any information you want to persist inside the container tracked via Git.
+
+Although you can install your own extensions, they will have to be re-installed when the container is rebuilt, unless you add them to the devcontainer definition.
+
+### Rebuilding Containers
+
+The first time you open a development container,
+it will take quite a while to open, as it's downloading various files to use to simulate the machine image it's running.
+In the future, it will open much faster, since it doesn't have to do this.
+
+If you make modifications to the development container setup (usually just the `.devcontainer` file), VS Code will ask you to rebuild the container to update it to account for these changes. Updating the source code of the service alone does not require the container to be rebuilt.
+
+This might delete some files if you aren't careful, so make a copy or commit/stash them first. Since the git repository is a level above each service's container, you can rebuild one container without affecting others, or deleting source file changes in another service's container.
+
 ## Repository Guide
 
 In order to keep the entire codebase in sync as it is developed,
@@ -47,7 +62,7 @@ The top level repository folder does not contain any projects on its own
 outside of various configuration files, convenience scripts, and GitHub actions.
 
 As described in the [Development Containers section](#development-containers),
-you can edit a service with its development container,
+you can edit a service via its development container,
 which will automatically take care of any required dependencies for you.
 
 Next, we'll break down the role of each portion of the system,
