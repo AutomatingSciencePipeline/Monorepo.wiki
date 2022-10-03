@@ -43,6 +43,13 @@ You should keep any information you want to persist inside the container tracked
 
 Although you can install your own extensions, they will have to be re-installed when the container is rebuilt, unless you add them to the devcontainer definition.
 
+### Troubleshooting Container Opening
+
+- "Docker returned an error. Make sure the Docker daemon is running and select an option how to proceed."
+  - You probably have Docker off. Re-open Docker Desktop so it starts its background process again.
+- Further troubleshooting
+  - <https://docs.docker.com/desktop/troubleshoot/overview/>
+
 ### Rebuilding Containers
 
 The first time you open a development container,
