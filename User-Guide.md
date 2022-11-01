@@ -50,11 +50,13 @@ you can download a zip from [here](https://github.com/AutomatingSciencePipeline/
 
 - TODO
 - Probably `docker compose up` but might need to do different stuff for devcontainer stuff?
+- To start the backend: in the repo root, run `docker-compose up -d`
+- To start the frontend: in the `/apps/frontend` folder, run `npm run dev`. May need to `npm install` first because container not up yet
 
 ## Shut Down your Local Copy
 
 - TODO
-- User interface or `docker compose down ` to shutdown the containers
+- User interface or `docker-compose down ` from repo root to shutdown the containers
 
 ### Correctly Close Docker
 
