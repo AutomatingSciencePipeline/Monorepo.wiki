@@ -45,8 +45,8 @@ Although you can install your own extensions, they will have to be re-installed 
 
 ### Troubleshooting Container Opening
 
-- "Docker returned an error. Make sure the Docker daemon is running and select an option how to proceed."
-  - You probably have Docker off. Re-open Docker Desktop so it starts its background process again.
+- VSCode says: "Docker returned an error. Make sure the Docker daemon is running and select an option how to proceed."
+  - You probably have Docker off. Re-open Docker Desktop so it starts its background process again, then press Retry on the VSCode popup
 - Further troubleshooting
   - <https://docs.docker.com/desktop/troubleshoot/overview/>
 

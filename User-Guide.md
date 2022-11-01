@@ -40,13 +40,21 @@ git clone git@github.com:AutomatingSciencePipeline/Monorepo.git
 If that isn't working for some reason,
 you can download a zip from [here](https://github.com/AutomatingSciencePipeline/Monorepo/archive/refs/heads/main.zip) instead.
 
+### Get the .env files
+
+- TODO section about getting the .env files from us.
+- Frontend folder has firebase public keys
+- Backend has the firebase admin sdk key for the python code to work with, we can't distribute this publicly
+
 ## Run the System Locally
 
-TODO
+- TODO
+- Probably `docker compose up` but might need to do different stuff for devcontainer stuff?
 
 ## Shut Down your Local Copy
 
-TODO
+- TODO
+- User interface or `docker compose down ` to shutdown the containers
 
 ### Correctly Close Docker
 
