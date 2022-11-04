@@ -43,6 +43,14 @@ You should keep any information you want to persist inside the container tracked
 
 Although you can install your own extensions, they will have to be re-installed when the container is rebuilt, unless you add them to the devcontainer definition.
 
+### Container and Host Dependency Incompatibilities
+
+Because the dev containers are simulated systems of their own, when package managers (ex. npm, pip) install packages, they will install the package versions appropriate for those platforms (ex. Windows versus Unix).
+This means that trying to use the files from a functioning devcontainer may not work on the host machine.
+As an example, in the frontend, if you were to run `npm install` from the Windows host machine, it would install the Windows implementations of those packages and produce plentiful vague error messages when trying to use them from the container.
+On the flip side, if you were to run `npm install` from inside the container (indended), then trying to run the node project on the Windows host machine would similarly result in error messages.
+If you want to stop using the container for some reason, you should delete all dependency folders and have the package managers reinstall them.
+
 ### Troubleshooting Container Opening
 
 - VSCode says: "Docker returned an error. Make sure the Docker daemon is running and select an option how to proceed."
