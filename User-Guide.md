@@ -100,6 +100,10 @@ When First logged in this should be what you see.
 To start an experiment click the blue new 
 experiment on the top left corner on the page.
 This should bring up the parameter editing page
-![parampage](https://user-images.githubusercontent.com/23245825/201237277-9453fc0e-6863-4b1c-9bbc-6db925c659f2.PNG)
+![parampage](https://user-images.githubusercontent.com/23245825/201238003-45dbc04f-2daf-4f20-8534-c6bbab01cbc4.PNG)
 ### The system currently supports 4 types of parameters, Integers, Floats, Booleans, and String
 #### String values are treated as constants and are not iterated on
+To add a parameter to the experiment click on the box that contains the type of parameter, this will add a form item that you can enter more information into like so.
+![EmptyParams](https://user-images.githubusercontent.com/23245825/201237724-faf26335-dfb2-43c8-aab9-1b3d894be9bc.PNG)
+You can then enter in the required information.
+
