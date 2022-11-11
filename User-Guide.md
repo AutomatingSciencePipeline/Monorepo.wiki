@@ -76,3 +76,9 @@ Once you're done using it, make sure to 'Quit Docker Desktop' when you're done
 to get your memory back.
 
 ![QuitDocker](https://i.imgur.com/ko3vFY2.png)
+
+###Running an Experiment
+Before running submitting an experiment to the system modify your code so that it accepts the location of a .ini config file to get access to experiment parameters,
+
+A guide for using .ini config files can be found here: https://docs.google.com/document/d/1kTmFn61QkkfWvBuImnBgnrRV0LtZva7u6gRnt_BK9zY/edit
+
