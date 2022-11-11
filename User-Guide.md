@@ -94,7 +94,12 @@ gl = 1
 mr = 0.2
 s = 1
 ```
-When First logged in 
+When First logged in this should be what you see.
 ![landing page](https://user-images.githubusercontent.com/23245825/201237091-42cd26fa-8649-4ecb-9386-bbabc3a85a01.PNG)
 
-![](https://imgur.com/LbyRaUo)
+To start an experiment click the blue new 
+experiment on the top left corner on the page.
+This should bring up the parameter editing page
+![parampage](https://user-images.githubusercontent.com/23245825/201237277-9453fc0e-6863-4b1c-9bbc-6db925c659f2.PNG)
+### The system currently supports 4 types of parameters, Integers, Floats, Booleans, and String
+#### String values are treated as constants and are not iterated on
