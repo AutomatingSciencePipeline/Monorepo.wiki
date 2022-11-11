@@ -95,5 +95,6 @@ mr = 0.2
 s = 1
 ```
 When First logged in 
+![landing page](https://user-images.githubusercontent.com/23245825/201237091-42cd26fa-8649-4ecb-9386-bbabc3a85a01.PNG)
 
 ![](https://imgur.com/LbyRaUo)
