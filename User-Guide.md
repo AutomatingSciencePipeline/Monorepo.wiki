@@ -64,7 +64,7 @@ Now you are ready to run an experiment.
 ## Shut Down your Local Copy
 
 - TODO
-- User interface or `docker-compose down ` from repo root to shutdown the containers
+- User interface or `docker-compose down` from repo root to shutdown the containers
 
 ### Correctly Close Docker
 

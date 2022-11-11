@@ -43,6 +43,15 @@ You should keep any information you want to persist inside the container tracked
 
 Although you can install your own extensions, they will have to be re-installed when the container is rebuilt, unless you add them to the devcontainer definition.
 
+## Running without Devcontainers
+
+TODO If you want to run without devcontainers, you will have to manually install some of the dependencies.
+
+- Node.js v14.15.1 specifically
+  - Other versions will lead to vague errors when trying to run the frontend!
+  - Download from the [Node.js old releases page](https://nodejs.org/download/release/v14.15.1/)
+  - Make sure you uninstall any other versions you have already installed
+
 ### Container and Host Dependency Incompatibilities
 
 Because the dev containers are simulated systems of their own, when package managers (ex. npm, pip) install packages, they will install the package versions appropriate for those platforms (ex. Windows versus Unix).
@@ -104,4 +113,3 @@ TODO
 ### Java Runner
 
 TODO
-
