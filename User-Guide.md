@@ -51,7 +51,7 @@ you can download a zip from [here](https://github.com/AutomatingSciencePipeline/
 1. run `docker-compose up --build`
 1. open a second terminal in `Monorepo/apps/frontend`
 1. run `npm install`
-1. run `npm run dev`
+1. once the packages are finished installing run `npm run dev`
 
 Now you are ready to run an experiment.
 
