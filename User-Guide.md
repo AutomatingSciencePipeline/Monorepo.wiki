@@ -96,4 +96,4 @@ s = 1
 ```
 When First logged in 
 
-![](https://imgur.com/a/x9QJJXo)
+![](https://imgur.com/LbyRaUo)
