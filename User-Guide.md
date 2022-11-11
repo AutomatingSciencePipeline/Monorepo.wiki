@@ -77,8 +77,8 @@ to get your memory back.
 
 ![QuitDocker](https://i.imgur.com/ko3vFY2.png)
 
-### Running an Experiment
-# Currently the system only accepts single file python projects that have a single return value
+# Running an Experiment
+### Currently the system only accepts single file python projects that have a single return value
 
 Before running submitting an experiment to the system modify your code so that it accepts the location of a .ini config file to get access to experiment parameters, also have your file print out the return value to the command line.
 
