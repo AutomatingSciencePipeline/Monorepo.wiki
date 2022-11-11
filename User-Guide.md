@@ -112,4 +112,6 @@ Once you have your desired parameters, click the next button to pull up the conf
 
 Afterwards a new item will appear on the home page. once the experiment is concluded a button to download the results of the experiment will appear along with the amount of successes and failures
 
-
+# Known bugs
+* for integers and floats if there is not a value for step the experiment runner will enter into an infinite loop
+* the home page can occasionally be finnicky with updating when new experiments are ran, a refresh of the page should fix that.
