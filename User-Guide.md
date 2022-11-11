@@ -52,6 +52,7 @@ you can download a zip from [here](https://github.com/AutomatingSciencePipeline/
 1. open a second terminal in `Monorepo/apps/frontend`
 1. run `npm install`
 1. once the packages are finished installing run `npm run dev`
+1. go to http://localhost:3000 and log in
 
 Now you are ready to run an experiment.
 
@@ -93,5 +94,6 @@ gl = 1
 mr = 0.2
 s = 1
 ```
+When First logged in 
 
-
+![Landing Page](https://imgur.com/a/x9QJJXo)
