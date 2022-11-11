@@ -48,10 +48,10 @@ you can download a zip from [here](https://github.com/AutomatingSciencePipeline/
 
 ## Run the System Locally
 1. open a terminal in Monorepo root 
-2. run `docker-compose up --build`
-3. open a second terminal in `Monorepo/apps/frontend`
-4. run `npm install`
-5. run `npm run dev`
+1. run `docker-compose up --build`
+1. open a second terminal in `Monorepo/apps/frontend`
+1. run `npm install`
+1. run `npm run dev`
 
 Now you are ready to run an experiment.
 
