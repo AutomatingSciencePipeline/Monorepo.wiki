@@ -78,16 +78,20 @@ to get your memory back.
 ![QuitDocker](https://i.imgur.com/ko3vFY2.png)
 
 ### Running an Experiment
-Before running submitting an experiment to the system modify your code so that it accepts the location of a .ini config file to get access to experiment parameters,
+# Currently the system only accepts single file python projects that have a single return value
+
+Before running submitting an experiment to the system modify your code so that it accepts the location of a .ini config file to get access to experiment parameters, also have your file print out the return value to the command line.
 
 A guide for using .ini config files can be found here: https://docs.google.com/document/d/1kTmFn61QkkfWvBuImnBgnrRV0LtZva7u6gRnt_BK9zY/edit
 
 Set up your code such that it will accept a .ini config file in the form of
-```[DEFAULT]
+```
+[DEFAULT]
 g = 5
 p = 50
 gl = 1
 mr = 0.2
 s = 1
 ```
+
 
