@@ -47,6 +47,7 @@ you can download a zip from [here](https://github.com/AutomatingSciencePipeline/
 - Backend has the firebase admin sdk key for the python code to work with, we can't distribute this publicly
 
 ## Run the System Locally
+# Running Without Docker Contatiners
 1. open a terminal in Monorepo root 
 1. run `docker-compose up --build`
 1. open a second terminal in `Monorepo/apps/frontend`
