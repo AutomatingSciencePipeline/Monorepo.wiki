@@ -95,8 +95,7 @@ Afterwards a new item will appear on the home page. once the experiment is concl
 * the home page can occasionally be finnicky with updating when new experiments are ran, a refresh of the page should fix that.
 
 ## Shut Down your Local Copy
-- TODO
-- User interface or `docker-compose down` from repo root to shutdown the containers
+- User interface, `docker-compose down`, or `Ctrl + C` if not running detached, from repo root to shutdown the containers
 
 ### Correctly Close Docker
 
