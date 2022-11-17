@@ -56,27 +56,6 @@ you can download a zip from [here](https://github.com/AutomatingSciencePipeline/
 
 Now you are ready to run an experiment.
 
-- TODO
-- Probably `docker compose up` but might need to do different stuff for devcontainer stuff?
-- To start the backend: in the repo root, run `docker-compose up -d`
-- To start the frontend: in the `/apps/frontend` folder, run `npm run dev`. May need to `npm install` first because container not up yet
-
-## Shut Down your Local Copy
-- TODO
-- User interface or `docker-compose down` from repo root to shutdown the containers
-
-### Correctly Close Docker
-
-Docker is very convenient for modular systems and development,
-but unfortunately, it can be quite a memory hog.
-In Windows task manager, it will show up as `Vmmem`,
-since it's using the WSL2 backend.
-
-Once you're done using it, make sure to 'Quit Docker Desktop' when you're done
-to get your memory back.
-
-![QuitDocker](https://i.imgur.com/ko3vFY2.png)
-
 # Running an Experiment
 ### Currently the system only accepts single file python projects that have a single return value
 
@@ -114,3 +93,19 @@ Afterwards a new item will appear on the home page. once the experiment is concl
 # Known bugs
 * for integers and floats if there is not a value for step the experiment runner will enter into an infinite loop
 * the home page can occasionally be finnicky with updating when new experiments are ran, a refresh of the page should fix that.
+
+## Shut Down your Local Copy
+- TODO
+- User interface or `docker-compose down` from repo root to shutdown the containers
+
+### Correctly Close Docker
+
+Docker is very convenient for modular systems and development,
+but unfortunately, it can be quite a memory hog.
+In Windows task manager, it will show up as `Vmmem`,
+since it's using the WSL2 backend.
+
+Once you're done using it, make sure to 'Quit Docker Desktop' when you're done
+to get your memory back.
+
+![QuitDocker](https://i.imgur.com/ko3vFY2.png)
