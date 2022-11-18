@@ -25,6 +25,8 @@ It can be installed with [this quick install link](vscode:extension/ms-vscode-re
 
 ## Development Containers
 
+> Note - as of Fall 2022, this system is not fully working yet. Until then, use the directions in the 'Running without Devcontainers' section.
+
 Each service in the project has its own [development container](https://code.visualstudio.com/docs/remote/containers),
 a Docker container that describes all dependencies and startup scripts needed to run the service. They also come pre-loaded with a bunch of relevant Visual Studio Code extensions for that service.
 
@@ -45,12 +47,12 @@ Although you can install your own extensions, they will have to be re-installed 
 
 ## Running without Devcontainers
 
-TODO If you want to run without devcontainers, you will have to manually install some of the dependencies.
+If you want to run without devcontainers, you will have to manually install some of the dependencies.
 
-- Node.js v14.15.1 specifically
+- Specific Node.js version v14.15.1
   - Other versions will lead to vague errors when trying to run the frontend!
   - Download from the [Node.js old releases page](https://nodejs.org/download/release/v14.15.1/)
-  - Make sure you uninstall any other versions you have already installed
+  - Make sure you uninstall any other versions you have already installed before trying to install this version
 
 ### Container and Host Dependency Incompatibilities
 
@@ -92,17 +94,15 @@ which will automatically take care of any required dependencies for you.
 Next, we'll break down the role of each portion of the system,
 what technologies it uses, and why it exists.
 
-TODO embed diagram
+> As of Fall 2022, this section is currently in the [Project Plan document](https://docs.google.com/document/d/1EcsoAmEUo8DS7LGOQmBP4Fj7Hs4RnHHUcwrb0x5Ec6g/edit#heading=h.7ni5k7zcz0fu), and will be expanded upon here later when the details are finalized.
+
+TODO embed image of system diagram
 
 ### Frontend
 
 TODO
 
 ### Backend
-
-TODO
-
-### Supabase
 
 TODO
 
@@ -113,3 +113,7 @@ TODO
 ### Java Runner
 
 TODO
+
+## Updating NPM Dependencies
+
+TODO migrate to wiki page <https://docs.google.com/document/d/1dTPyqyJV0d6_K5R-NeKyX4dnM5PHDZGoYHW1yeD1CLU/edit>
