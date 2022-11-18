@@ -26,7 +26,7 @@ Directions to fix that can be found [here](https://icij.gitbook.io/datashare/faq
 
 Because the frontend is not yet in its own container, you will also have to install a specific version of Node.js. This will not be required in the final form of the system.
 
-Directions for doing so can be found on the [Dev Guide](Dev-Guide.md#running-without-devcontainers).
+Directions for doing so can be found on the [Dev Guide](Dev-Guide#running-without-devcontainers).
 
 ### Retrieve the Code
 
@@ -89,7 +89,7 @@ Notes about what services will need to be set up:
 
 Now you are ready to run an experiment.
 
-See the [Running an Experiment guide](./RunningAnExperiment.md).
+See the [Running an Experiment guide](./RunningAnExperiment).
 
 ## Shut Down your Local Copy
 

@@ -2,7 +2,7 @@
 
 This section covers how to, as a user of the Automating Science Project system, with an instance of the system already running, run an experiment and view its output.
 
-If you need a local copy the system, view the [User guide](./User-Guide.md).
+If you need a local copy the system, view the [User guide](./User-Guide).
 
 ## Prepare your Code
 
