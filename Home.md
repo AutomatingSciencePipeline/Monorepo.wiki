@@ -1,5 +1,7 @@
 # Welcome to the Monorepo wiki
 
-[Here](https://github.com/AutomatingSciencePipeline/Monorepo/wiki/User-Guide) is a link to the current User Guide 
+**To get a local copy of the system running on your own computer**: Start by following the [User guide](./User-Guide.md)
 
-This currently also contains **docs from the [old repo](https://github.com/GLADOSPipeline/Monorepo/wiki) prefixed with `Old`** - this message will be removed once that has changed.
+**To run an experiment on a running copy of the system**: Follow the [Running an Experiment guide](./RunningAnExperiment.md)
+
+This currently also contains docs from the [old repo](https://github.com/GLADOSPipeline/Monorepo/wiki) prefixed with `Old`. These files are no longer up to date, and are planned to be removed, but are kept for developer reference. This message will be removed once the files have been removed.
