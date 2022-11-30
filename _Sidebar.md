@@ -1,40 +1,28 @@
-# Testing sidebar
+# Pages
 
-* Top level
-  * Nested once
-    * Nested twice
-
-- [Testing sidebar](#testing-sidebar)
-  - [Heading](#heading)
-    - [Some Code](#some-code)
-    - [](#)
-
-<!-- https://gist.github.com/pierrejoubert73/902cc94d79424356a8d20be2b382e1ab -->
+[Home](./Home)
 
 <details>
-  <summary>Click me</summary>
-  
-## Heading
+<summary>Getting Started</summary>
 
-  1. Foo
-  2. Bar
-     * Baz
-     * Qux
-
-### Some Code
-
-  ```js
-  function logSomething(something) {
-    console.log('Something', something);
-  }
-  ```
-
-### 
+* [User Setup Guide](./User-Guide)
+* [Running an Experiment](./RunningAnExperiment)
 
 </details>
 
-* Get Started
-  * [User guide](./User-Guide)
-  * [Running an Experiment](./RunningAnExperiment)
+<details>
+<summary>Contributing</summary>
 
+* [Contributing Guidelines](./Contributing)
+* [Developer Setup Guide](./User-Guide)
 
+</details>
+
+<details>
+<summary>Archive</summary>
+
+* [Old User Guide](Old/Old-User-Guide)
+* [Old Admin Guide](Old/Old-Admin-Guide)
+* [Old Dev Guide](Old/Old-Dev-Guide)
+
+</details>
