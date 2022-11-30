@@ -3,6 +3,8 @@
     "MD033": {
         "allowed_elements": ["details", "summary", "video", "source"]
     },
+    // Ignore line length limit of 80 that seems to be present by default
+    "MD013": false,
     // We still want to use bolding on its own line even if not for heading purposes 
     "MD036": false
 }

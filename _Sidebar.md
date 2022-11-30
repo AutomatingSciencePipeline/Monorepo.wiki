@@ -6,7 +6,7 @@
 <summary>Getting Started</summary>
 
 * [User Setup Guide](./User-Guide)
-* [Running an Experiment](./RunningAnExperiment)
+* [Running an Experiment](./Running-An-Experiment)
 
 </details>
 

@@ -47,6 +47,8 @@ git clone git@github.com:AutomatingSciencePipeline/Monorepo.git
 
 If that isn't working for some reason,
 you can download a zip from [here](https://github.com/AutomatingSciencePipeline/Monorepo/archive/refs/heads/main.zip) instead.
+Note that, if you download a zip, Windows or antivirus programs may block you from running the code,
+in which case you will have to navigate various security dialogs to unblock it.
 
 ### Get the .env files
 
@@ -91,7 +93,7 @@ Notes about what services will need to be set up:
 
 Now you are ready to run an experiment.
 
-See the [Running an Experiment guide](./RunningAnExperiment).
+See the [Running an Experiment guide](./Running-An-Experiment).
 
 ## Shut Down your Local Copy
 
