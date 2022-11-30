@@ -1,0 +1,8 @@
+{
+    // Enable raw HTML for select things
+    "MD033": {
+        "allowed_elements": ["details", "summary", "video", "source"]
+    },
+    // We still want to use bolding on its own line even if not for heading purposes 
+    "MD036": false
+}
