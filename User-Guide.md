@@ -55,6 +55,8 @@ For security reasons, these cannot be publicly distributed with the rest of the 
 
 You can get a copy of our `.env` file from our private Discord in the [#env-files channel](https://discord.com/channels/1017208818989539368/1042935101601873970). Note that you must already be a member of the Discord to open this link; contact us if you need access.
 
+The file should be named exactly `.env` (no file name, file extension of `env`) and placed in the root folder of the repository.
+
 #### Alternative: Set up your own .env file
 
 TODO This section will provide an overview of the steps needed to set up a totally separate version of the project that does not need our `.env` file, in case the user doesn't want to be linked to our own hosted resources.
