@@ -11,7 +11,7 @@ If you need a local copy the system, view the [User guide](./User-Guide).
 ### Python
 A sample script for Python can be found [in the repository](https://github.com/AutomatingSciencePipeline/Monorepo/blob/main/scripts/proof_of_concept/addNumsforConfig.py).
 
-Before running submitting an experiment to the system modify your code so that it accepts the location of a .ini config file to get access to experiment parameters, also have your file print out the return value to the command line.
+Before running submitting an experiment to the system modify your code so that it accepts the location of a .ini config file as a command line argument to get access to experiment parameters, also have your file print out the return value to the command line.
 
 A guide for using .ini config files can be found here: <https://docs.google.com/document/d/1kTmFn61QkkfWvBuImnBgnrRV0LtZva7u6gRnt_BK9zY/edit> (TODO migrate to wiki page)
 
