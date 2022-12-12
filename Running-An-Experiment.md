@@ -25,6 +25,8 @@ gl = 1
 mr = 0.2
 s = 1
 ```
+### Java
+A sample script for Java can be found [in the repository](https://github.com/AutomatingSciencePipeline/Monorepo/blob/main/scripts/proof_of_concept/AddNumsJavaFiles).
 
 ## Uploading to the System
 
