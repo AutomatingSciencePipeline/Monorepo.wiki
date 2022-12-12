@@ -28,6 +28,18 @@ s = 1
 ### Java
 A sample script for Java can be found [in the repository](https://github.com/AutomatingSciencePipeline/Monorepo/blob/main/scripts/proof_of_concept/AddNumsJavaFiles).
 
+Similarly to Python configure your Java project to accept the location of a properties config file as a command line argument to get access to experiment parameters, also have your file print out the return value to the command line. 
+
+Set up your code such that it will accept a .properties config file in the form of
+
+```
+g = 5
+p = 50
+gl = 1
+mr = 0.2
+s = 1
+```
+
 ## Uploading to the System
 
 When First logged in this should be what you see.
