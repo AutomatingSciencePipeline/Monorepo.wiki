@@ -48,22 +48,23 @@ When First logged in this should be what you see.
 ![landing page](https://user-images.githubusercontent.com/23245825/201237091-42cd26fa-8649-4ecb-9386-bbabc3a85a01.PNG)
 
 To start an experiment click the blue 'new experiment' button on the top left corner on the page.
-This should bring up the parameter editing page
+This should bring up the parameter editing page.
 
 ![parampage](https://user-images.githubusercontent.com/23245825/207173048-94b05c8c-9f7e-4392-a31b-bcef1f8877d6.png)
 
+If your project outputs a file as it's result specify the name of the file in the File Output textbox so that the system knows how to find it
 The system currently supports 4 types of parameters: Integers, Floats, Booleans, and String.
 String values are treated as constants, and are not iterated on.
 
 To add a parameter to the experiment click on the box that contains the type of parameter. This will add a form item that you can enter more information into like so.
 
-![EmptyParams](https://user-images.githubusercontent.com/23245825/201237724-faf26335-dfb2-43c8-aab9-1b3d894be9bc.PNG)
+![EmptyParams](https://user-images.githubusercontent.com/23245825/207173344-4cace7e6-58f0-4c1f-9291-febfea75a4f1.png)
 You can then enter in the required information.
 Once you have your desired parameters, click the next button to pull up the confirmation page. Clicking next again will bring up a page that contains a dropzone, when you are ready to run your experiment drag your experiment file into the dropzone and click dispatch.
 
-Afterwards a new item will appear on the home page. once the experiment is concluded a button to download the results of the experiment will appear along with the amount of successes and failures
+Afterwards a new item will appear on the home page. once the experiment is concluded a button to download the results of the experiment will appear along with the amount of successes and failures.
+If you specified a File Output there will also be a separate button to download a zip of each file output from the experiment runs
 
 ## Known bugs
 
-* for integers and floats if there is not a value for step the experiment runner will enter into an infinite loop
 * the home page can occasionally be finnicky with updating when new experiments are ran, a refresh of the page should fix that
