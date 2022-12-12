@@ -40,6 +40,8 @@ mr = 0.2
 s = 1
 ```
 
+After editing your Java project, export it into a .jar file. A good guide on how to do so in IntelliJ can be found [here](https://www.jetbrains.com/help/idea/compiling-applications.html)
+
 ## Uploading to the System
 
 When First logged in this should be what you see.
