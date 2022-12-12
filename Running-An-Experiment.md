@@ -50,7 +50,7 @@ When First logged in this should be what you see.
 To start an experiment click the blue 'new experiment' button on the top left corner on the page.
 This should bring up the parameter editing page
 
-![parampage](https://user-images.githubusercontent.com/23245825/201238003-45dbc04f-2daf-4f20-8534-c6bbab01cbc4.PNG)
+![parampage](https://user-images.githubusercontent.com/23245825/207173048-94b05c8c-9f7e-4392-a31b-bcef1f8877d6.png)
 
 The system currently supports 4 types of parameters: Integers, Floats, Booleans, and String.
 String values are treated as constants, and are not iterated on.
