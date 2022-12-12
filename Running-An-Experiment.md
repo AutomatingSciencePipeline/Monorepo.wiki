@@ -8,7 +8,8 @@ If you need a local copy the system, view the [User guide](./User-Guide).
 
 > Fall 2022: Currently, the system only accepts single file python projects that have a single return value.
 
-A sample script can be found [in the repository](https://github.com/AutomatingSciencePipeline/Monorepo/blob/main/scripts/proof_of_concept/addNumsforConfig.py).
+###Python
+A sample script for Python can be found [in the repository](https://github.com/AutomatingSciencePipeline/Monorepo/blob/main/scripts/proof_of_concept/addNumsforConfig.py).
 
 Before running submitting an experiment to the system modify your code so that it accepts the location of a .ini config file to get access to experiment parameters, also have your file print out the return value to the command line.
 
