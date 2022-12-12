@@ -6,7 +6,7 @@ If you need a local copy the system, view the [User guide](./User-Guide).
 
 ## Prepare your Code
 
-> Fall 2022: Currently, the system only accepts single file python projects that have a single return value.
+> Winter 2022: Currently, the system only accepts single file python projects or Java .jar applications that have a single return value or output to a CSV file.
 
 ### Python
 A sample script for Python can be found [in the repository](https://github.com/AutomatingSciencePipeline/Monorepo/blob/main/scripts/proof_of_concept/addNumsforConfig.py).
