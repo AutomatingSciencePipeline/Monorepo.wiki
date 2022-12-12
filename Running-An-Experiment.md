@@ -32,7 +32,7 @@ Similarly to Python configure your Java project to accept the location of a prop
 
 Set up your code such that it will accept a .properties config file in the form of
 
-```
+```properties
 g = 5
 p = 50
 gl = 1
