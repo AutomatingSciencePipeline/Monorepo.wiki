@@ -1,6 +1,6 @@
 # GLADOS Server
 
-Rose-Hulman is currently running a debian server named GLADOS to host the frontend webserver and backend for the system.
+Rose-Hulman is currently running a Debian server named GLADOS to host the frontend webserver and backend for the system.
 
 Normal users should not need this connection information, as the system's frontend should eliminate any need to connect to the GLADOS server directly.
 
