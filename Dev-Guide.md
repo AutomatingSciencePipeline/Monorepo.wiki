@@ -62,25 +62,38 @@ and will also attempt to update python and node packages for you.
   uninstalling programs you already have installed, or restarting your computer.
 4. Open VSCode and open the repo root folder as a workspace folder
 5. Accept the extension suggestions that the workspace is offering
+   - If VSCode does not prompt you to install any extensions, 
 6. Decline opening the workspace in a container (since you have chosen the directions path to not use them)
 7. Configure the python interpreter via Ctrl+Shift+P `Python: Select Interpreter` and pick `Use Python from 'python.defaultInterpreterPath' setting`
    - Remember, you must have ran the dev-install script (which creates the venv this points to) for this Python install to exist
 
 Instead of using Docker to host each service, you can run them on your local machine with the directions below.
 
-### Launch the Python portion
+### Launch the Backend portion
 
-TODO make this a vscode Run task
+#### Run Backend via VSCode Run and Debug
 
-1. Open a terminal to the `/apps/backend` directory
+1. Open VSCode
+2. Open the repo root folder as a workspace folder
+3. Open the 'Run and Debug' pane and launch the 'Debug Backend' task
+
+#### Run Backend via Command Line
+
+1. Open a bash terminal to the `/apps/backend` directory
 2. Activate the python virtual environment created by the setup script.
    - In bash: `source ./.venv/scripts/activate`
-   - In powershell: `./.venv/scripts/Activate.ps1`
-3. Execute the last line of `backend.Dockerfile`, which should be similar to `flask run --host=0.0.0.0 -p 5050`
+3. Execute the last line of `frontend.Dockerfile`, which should be similar to `flask run --host=0.0.0.0 -p 5050`
+   - You'll need a copy of the env file located in the backend folder. This should have already been set up for you by the dev install script. You can run the install script again to replace the copy in the backend folder with your copy in the repo root.
 
-### Launch the Node portion
+### Launch the Frontend portion
 
-TODO make this a vscode Run task
+#### Run Frontend via VSCode Run and Debug
+
+1. Open VSCode
+2. Open the repo root folder as a workspace folder
+3. Open the 'Run and Debug' pane and launch the 'Debug Frontend' task
+
+#### Run Frontend via Command Line
 
 1. Open a terminal to the `/apps/frontend` directory
 2. Execute the last line of `frontend.Dockerfile`, which should be similar to `npm run dev`
