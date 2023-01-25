@@ -17,6 +17,7 @@
 * [Developer Setup Guide](./User-Guide)
 * [Repository Guide](./Repository-Guide)
 * [Connecting to the GLADOS Server](./Connecting-To-Glados)
+* [Using GitHub Ci](./GitHub CI Quick Links)
 
 </details>
 
