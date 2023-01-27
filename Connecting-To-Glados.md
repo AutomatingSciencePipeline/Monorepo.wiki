@@ -34,8 +34,11 @@ This is done manually for the time being, to update the version running on the G
 
 
 `docker container stop glados-frontend glados-backend`
+
 `git pull`
+
 `sudo docker compose up --build -d`
+
 `docker ps`
 
 
