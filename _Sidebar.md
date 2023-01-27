@@ -17,7 +17,14 @@
 * [Developer Setup Guide](./User-Guide)
 * [Repository Guide](./Repository-Guide)
 * [Connecting to the GLADOS Server](./Connecting-To-Glados)
-* [Understanding GitHub CI](https://github.com/AutomatingSciencePipeline/Monorepo/wiki/GitHub-CI-Quick-Links)
+
+</details>
+
+<details>
+<summary>Background Information</summary>
+
+* [Repository History](./History)
+* [Understanding GitHub CI](./GitHub-CI-Quick-Links)
 
 </details>
 
