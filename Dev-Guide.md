@@ -19,14 +19,22 @@ It can be downloaded [here](https://code.visualstudio.com/download).
 
 ### Remote Development Extensions
 
-The Remote Development extension pack for VS Code allows you to connect your IDE to connect to remote servers, or containers, and develop from them as if they were your local computer.
+The Remote Development extension pack for VS Code allows you to connect your IDE to connect to remote servers, or containers,
+and develop from them as if they were your local computer.
 
-It can be installed with [this quick install link](vscode:extension/ms-vscode-remote.vscode-remote-extensionpack) or downloaded via its [marketplace page](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack).
+It can be installed with [this quick install link](vscode:extension/ms-vscode-remote.vscode-remote-extensionpack)
+or downloaded via its [marketplace page](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack).
 
-## Development Containers
+## Info on Development Containers
+
+> Note - as of Winter Quarter 2022, the devcontainers system is not fully working yet, so go with the Without Devcontainers approach.
+
+<details>
+<summary>Info on Devcontainers vs Without</summary>
 
 Each service in the project has its own [development container](https://code.visualstudio.com/docs/remote/containers),
-a Docker container that describes all dependencies and startup scripts needed to run the service. They also come pre-loaded with a bunch of relevant Visual Studio Code extensions for that service.
+a Docker container that describes all dependencies and startup scripts needed to run the service.
+They also come pre-loaded with a bunch of relevant Visual Studio Code extensions for that service.
 
 The system has numerous benefits:
 
@@ -43,41 +51,53 @@ And a few downsides:
 
 Depending on your choice, follow the directions in one of the below sections:
 
-> Note - the devcontainers system is not fully working yet.
-
-- [Running with Devcontainers](#running-with-devcontainers)
 - [Running without Devcontainers](#running-with-devcontainers)
+- [Running with Devcontainers](#running-with-devcontainers)
+
+</details>
 
 ## Running without Devcontainers
 
 If you want to run without devcontainers,
 you will have to install the dependencies on your local machine.
-The `dev-install.sh` bash script in the repo root should help with this,
+The `dev-install.sh` bash script in the repo root will help with this,
 and will also attempt to update python and node packages for you.
 
 1. Have git bash installed
-2. Open a bash window in the root of the repo
+2. Open a new bash window in the root of the repo. You may have to do this multiple times, so 
 3. Run `bash dev-install.sh` and follow any GUIs or prompts that it makes in the setup process.
-  This could involve re-opening the shell (to refresh env vars) and running the script again,
-  uninstalling programs you already have installed, or restarting your computer.
+    - This could involve **re-opening the shell (to refresh env vars) and running the script again,**
+      uninstalling programs you already have installed, or restarting your computer.
 4. Open VSCode and open the repo root folder as a workspace folder
 5. Accept the extension suggestions that the workspace is offering
-   - If VSCode does not prompt you to install any extensions, 
+   - If VSCode does not prompt you to install any extensions,
+     you can go to the Extensions VSCode tab and open the "Recommended" collapsible section.
+     Note that this section contains both workspace and VSCode-suggested extensions. You can tell which is which in their hover tooltip or extension page:
+     ![This extension is recommended by users of the current workspace](https://i.imgur.com/ZiHZDVs.png)
 6. Decline opening the workspace in a container (since you have chosen the directions path to not use them)
+   ![Don't Open in Container](https://i.imgur.com/6MooVaJ.png)
 7. Configure the python interpreter via Ctrl+Shift+P `Python: Select Interpreter` and pick `Use Python from 'python.defaultInterpreterPath' setting`
    - Remember, you must have ran the dev-install script (which creates the venv this points to) for this Python install to exist
 
-Instead of using Docker to host each service, you can run them on your local machine with the directions below.
+### Build and Run the Servies
 
-### Launch the Backend portion
+You can quickly build the service containers via VSCode Tasks.
 
-#### Run Backend via VSCode Run and Debug
+Ctrl+Shift+P -> Tasks: Run Task -> "Docker Compose Up (Attached)"
+
+Alternatively, instead of using Docker to host each service, you could also run them on your local machine with the directions below.
+
+#### Launch the Backend portion
+
+> Warning: There might be some python dependencies of experiments or the system that don't work on windows. We usually run it in a container so do this at your own risk.
+
+##### Run Backend via VSCode Run and Debug
 
 1. Open VSCode
 2. Open the repo root folder as a workspace folder
 3. Open the 'Run and Debug' pane and launch the 'Debug Backend' task
 
-#### Run Backend via Command Line
+##### Run Backend via Command Line
 
 1. Open a bash terminal to the `/apps/backend` directory
 2. Activate the python virtual environment created by the setup script.
@@ -85,20 +105,25 @@ Instead of using Docker to host each service, you can run them on your local mac
 3. Execute the last line of `frontend.Dockerfile`, which should be similar to `flask run --host=0.0.0.0 -p 5050`
    - You'll need a copy of the env file located in the backend folder. This should have already been set up for you by the dev install script. You can run the install script again to replace the copy in the backend folder with your copy in the repo root.
 
-### Launch the Frontend portion
+#### Launch the Frontend portion
 
-#### Run Frontend via VSCode Run and Debug
+##### Run Frontend via VSCode Run and Debug
 
 1. Open VSCode
 2. Open the repo root folder as a workspace folder
 3. Open the 'Run and Debug' pane and launch the 'Debug Frontend' task
 
-#### Run Frontend via Command Line
+##### Run Frontend via Command Line
 
 1. Open a terminal to the `/apps/frontend` directory
 2. Execute the last line of `frontend.Dockerfile`, which should be similar to `npm run dev`
 
 ## Running with Devcontainers
+
+> Note - as of Winter Quarter 2022, the devcontainers system is not fully working yet, so go with the Without Devcontainers approach.
+
+<details>
+<summary>Info on Devcontainers</summary>
 
 In order to open a service's dev container, simply open the folder of the service, and the Remote Contaiers extension should prompt you to re-open it in a container instead.
 
@@ -137,3 +162,5 @@ In the future, it will open much faster, since it doesn't have to do this.
 If you make modifications to the development container setup (usually just the `.devcontainer` file), VS Code will ask you to rebuild the container to update it to account for these changes. Updating the source code of the service alone does not require the container to be rebuilt.
 
 This might delete some files if you aren't careful, so make a copy or commit/stash them first. Since the git repository is a level above each service's container, you can rebuild one container without affecting others, or deleting source file changes in another service's container.
+
+</details>
