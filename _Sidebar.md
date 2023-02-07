@@ -14,7 +14,7 @@
 <summary>Contributing</summary>
 
 * [Contributing Guidelines](./Contributing)
-* [Developer Setup Guide](./User-Guide)
+* [Developer Setup Guide](./Dev-Guide)
 * [Repository Guide](./Repository-Guide)
 * [Connecting to the GLADOS Server](./Connecting-To-Glados)
 
