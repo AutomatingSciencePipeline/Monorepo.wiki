@@ -1,9 +1,9 @@
-# Pages
+# Sections
 
 [Home](./Home)
 
 <details>
-<summary>Getting Started</summary>
+<summary>Users: Getting Started</summary>
 
 * [User Setup Guide](./User-Guide)
 * [Running an Experiment](./Running-An-Experiment)
@@ -11,7 +11,7 @@
 </details>
 
 <details>
-<summary>Contributing</summary>
+<summary>Devs: Contributing</summary>
 
 * [Contributing Guidelines](./Contributing)
 * [Developer Setup Guide](./Dev-Guide)
