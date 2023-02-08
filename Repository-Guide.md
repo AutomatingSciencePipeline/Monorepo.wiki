@@ -25,7 +25,7 @@ Shellcheck linter for bash scripts
 
 Check the gitattributes file for various settings and explanations of why they are that way
 
-Github Wiki as a git sub module so it's easier to edit in editor and as you work
+Github Wiki as a git sub module so it's easier to edit in editor and as you work (see the Contributing page "Local Copy of the Docs" section)
 
 Markdownlint
 
