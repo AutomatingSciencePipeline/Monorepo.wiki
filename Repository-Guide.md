@@ -75,6 +75,8 @@ To install new python dependencies, use `pipenv install` instead of `pip install
 
 The lockfile should be updated automatically when you use `pipenv install`, but in case you need to make one manually, use `pipenv lock`.
 
+To install dev dependencies use the --dev flag Example: pipenv install --dev pytest
+
 ## Python Runner
 
 TODO
