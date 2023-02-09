@@ -32,7 +32,6 @@ If asked to save the host's fingerprint, you can respond with yes to not get the
 
 This is done manually for the time being, to update the version running on the Glados server, ssh into the server and execute the following commands in the home/chanb/GitHub/Monorepo (need sudo access):
 
-
 `docker container stop glados-frontend glados-backend`
 
 `git pull`
@@ -41,7 +40,4 @@ This is done manually for the time being, to update the version running on the G
 
 `docker ps`
 
-
 You should see a status report confirming the two containers glados-frontend and glados-backend are running. Connect to glados.csse.rose-hulman.edu on your machine connected to the Rose-Hulman network to ensure that the server is reachable.
-
-

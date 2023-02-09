@@ -13,9 +13,26 @@ which will automatically take care of any required dependencies for you. -->
 Next, we'll break down the role of each portion of the system,
 what technologies it uses, and why it exists.
 
-> This section is currently in the [Project Plan document](https://docs.google.com/document/d/1EcsoAmEUo8DS7LGOQmBP4Fj7Hs4RnHHUcwrb0x5Ec6g/edit#heading=h.7ni5k7zcz0fu), and will be expanded upon here later when the details are finalized.
+> This section is currently partly in the [Project Plan document](https://docs.google.com/document/d/1EcsoAmEUo8DS7LGOQmBP4Fj7Hs4RnHHUcwrb0x5Ec6g/edit#heading=h.7ni5k7zcz0fu), and will be expanded upon here later when the details are finalized.
 
 TODO embed image of system diagram
+
+## Github Projects Task Board
+
+- New: Needs clarification with teammates and/or client
+- Consult Jason: specifically awaiting info from or attention of client
+- Backlog: Stuff we could do but don't plan to work on soon
+- Ready: Stuff we could do and do plan to work on soon
+- In Progress: Stuff we're actively working on (move it back to Ready if you aren't)
+- In Review: Stuff we've finished but need to check it over next client meeting
+- Done: Stuff we've finished and client has checked it over
+- Eventually: Stretch goals and/or stuff that won't happen for a while
+
+Tried it out over Trello because it would keep the information tied to our repo
+
+Github Milestones system used to keep track of when tasks are supposed to be due, it kinda sucks because you can't say "I want it due this day" unless you have a milestone for that day. Access it from the Github issues page as a tiny button, or here <https://github.com/AutomatingSciencePipeline/Monorepo/milestones>
+
+We are using a monorepo partly because Milestones are repo-specific
 
 ## Repo Setup
 
@@ -35,30 +52,63 @@ VSCode with suggested extensions and workspace config as a middle ground
 
 TODO
 
+We've been using windows host machines exclusively, it's important to note that windows/linux hosts have different capabilities on some levels, ex. I (Rob) don't think linux machines can run Windows container images, but not certain
+
+Glados server is a linux host
+
 ## Frontend
 
-TODO
+### Next.js
 
-Next.js (React) (Node) (Javascript)
-Typescript
-NPM
-Mantine forms
-Tailwind css
-ESLint
+We're using it because the past team was.
 
-### Updating Project Node Dependencies
+Framework on top of React
+
+Offers a bunch of optimization stuff like server-side componenets that we aren't really using
+
+### Typescript
+
+Javascript but better
+
+Type safety, can get kinda annoying, but catches a lot of mistakes at editor time rather than runtime
+
+### Node Version Manager (and its windows variant)
+
+Installs Node for you without conflicting with other installs on your machine. Dev setup script should handle it for you.
+
+### Node Package Manager NPM
+
+Installs node dependencies.
+
+Unclear if using pnpm or yarn would have much of a performance benefit over npm because we already use Node Version Manager
+
+#### Updating Project Node Dependencies
 
 TODO migrate to wiki page <https://docs.google.com/document/d/1dTPyqyJV0d6_K5R-NeKyX4dnM5PHDZGoYHW1yeD1CLU/edit>
 
+### Mantine forms
+
+This is currently behind a major versions, we should™ update it
+
+### Tailwind CSS
+
+We're using it because the past team was. Not super attached.
+
+Sorta like boostrap where it has a bunch of css classes that are named based on what css properties they apply
+
+### ESLint
+
 ## Backend
 
-TODO
+It currently serves as the only experiment runner
 
-Python (3.8, basic types support)
-pylint (linter)
-yapf (auto-formatter)
+### Python (3.8, basic types support)
+
+### Pyenv
 
 We use `Pyenv` to install python on the host machine, the dev setup script will handle it for you.
+
+### Pipenv and dependencies
 
 We're using `Pipenv` to manage our python virtual environment and package installs because:
 
@@ -67,27 +117,59 @@ We're using `Pipenv` to manage our python virtual environment and package instal
 
 We're using it instead of `pip freeze` because that approach would need multiple freeze files (normal, windows-specific, etc).
 
-### Updating Project Python Dependencies
+#### Updating Project Python Dependencies
 
 TODO As described above, we're using `pipenv` to manage python dependencies. Usage info can be found [here](https://pipenv.pypa.io/en/latest/basics/#general-recommendations-version-control).
 
 To install new python dependencies, use `pipenv install` instead of `pip install`.
 
+To install new dev dependencies use the `--dev` flag, for example, `pipenv install --dev pytest` to add pytest
+
 The lockfile should be updated automatically when you use `pipenv install`, but in case you need to make one manually, use `pipenv lock`.
 
-To install dev dependencies use the --dev flag Example: pipenv install --dev pytest
+### pylint (linter)
+
+The config file for this is currently in repo root
+
+### yapf (auto-formatter)
 
 ## Python Runner
 
 TODO
 
+Currently the backend serves this role
+
 ## Java Runner
 
 TODO
 
-## Firebase User Data and Authentication
+Currently the backend serves this role
 
-TODO
+## Firebase
+
+Ideally this will be removed from the system eventually because it is not open source
+
+Free plan
+
+Client is a firebase console admin and can add/remove people.
+
+<https://console.firebase.google.com/u/0/project/gladosbase/overview>
+
+### Authentication
+
+Not the end-goal solution for auth, but a great middle ground for now.
+
+### Firestore Database
+
+We are using the firestore 'subscribe to data' feature on the frontend
+
+Can't keep everything in here because of storage + read/write usage costs
+
+Some of the data here could be moved to MongoDB
+
+### Storage
+
+To be replaced with MongoDB
 
 ## MongoDB Experiment Data Storage
 
@@ -96,3 +178,15 @@ TODO
 ## Docker Swarm vs Kubernetes
 
 TODO
+
+Have to pick which distributed system platform will work best
+
+We ran into issues with having both linux and windows host machines on docker swarm (which means we couldn't have both Glados Server and our own dev machines contributing computing power), unclear if kube will allow this or not
+
+## GLADOS Server
+
+Linux machine that is the docker host for the deployed system (nothing runs at system level, it's all inside docker)
+
+Hosted in the rose CSSE department
+
+See [Connecting to the GLADOS Server](./Connecting-To-Glados)
