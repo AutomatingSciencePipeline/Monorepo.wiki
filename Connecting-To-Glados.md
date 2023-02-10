@@ -30,14 +30,38 @@ If asked to save the host's fingerprint, you can respond with yes to not get the
 
 ## Server Maintenance
 
-This is done manually for the time being, to update the version running on the Glados server, ssh into the server and execute the following commands in the home/chanb/GitHub/Monorepo (need sudo access):
+This is done manually for the time being, to update the version running on the Glados server, ssh into the server and execute the following commands in the `usr/local/bin/github/Monorepo`. You'll need sudo access to run some of these commands.
 
-`docker container stop glados-frontend glados-backend`
+Note that if you're setting it up for the first time, you'll need to set up a .env file.
+
+Upon connecting, You'll be in your own user directory, so `cd ../..` to the top level directory.
+
+Change to the folder the repository is in:
+
+`cd usr/local/bin/github/Monorepo`
+
+### Option 1: Run the Restart Script
+
+Run `bash deployed-restart.sh`
+
+### Option 2: Run the Commands Manually
+
+Stop all running containers:
+
+`docker ps -aq | xargs docker stop | xargs docker rm`
+
+(learn how that command works [here](https://www.cloudbees.com/blog/docker-how-to-stop-and-remove-all-containers-at-once))
+
+Pull the latest files from the git repo:
 
 `git pull`
 
+Build the containers again (with the files you git pulled earlier):
+
 `sudo docker compose up --build -d`
 
-`docker ps`
+Check if they're running successfully:
 
-You should see a status report confirming the two containers glados-frontend and glados-backend are running. Connect to glados.csse.rose-hulman.edu on your machine connected to the Rose-Hulman network to ensure that the server is reachable.
+`docker ps -a`
+
+You should see a status report confirming the three containers glados-frontend, glados-backend, and glados-mongodb are running. Connect to glados.csse.rose-hulman.edu on your machine connected to the Rose-Hulman network to ensure that the server is reachable.
