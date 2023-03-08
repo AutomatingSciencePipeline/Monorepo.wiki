@@ -51,6 +51,12 @@ This section contains information that we think will be valuable to the third te
 
 - [Understanding GitHub CI](./GitHub-CI-Quick-Links)
 - TODO continue this list
+- TODO "Surviving Stripes and Senior Project Paperwork"
+  - Weeks to watch out for sudden bursts of non-project work
+  - Mock Rose Show
+  - Ethics Assignment
+  - Engineering Standards Assignment
+  - WK10 final document submission and individual performance reviews
 
 ## Third Team
 
