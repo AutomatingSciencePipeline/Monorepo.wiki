@@ -11,7 +11,7 @@
 </details>
 
 <details>
-<summary>Devs: Contributing</summary>
+<summary>Developers: Contributing</summary>
 
 * [Contributing Guidelines](./Contributing)
 * [Developer Setup Guide](./Dev-Guide)

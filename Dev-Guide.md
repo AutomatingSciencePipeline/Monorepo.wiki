@@ -64,7 +64,7 @@ The `dev-install.sh` bash script in the repo root will help with this,
 and will also attempt to update python and node packages for you.
 
 1. Have git bash installed
-2. Open a new bash window in the root of the repo. You may have to do this multiple times, so 
+2. Open a new bash window in the root of the repo. You may have to do this multiple times, so consider copying the folder path to your clipboard, or using some other approach of your choice to make it easy to get back to this folder.
 3. Run `bash dev-install.sh` and follow any GUIs or prompts that it makes in the setup process.
     - This could involve **re-opening the shell (to refresh env vars) and running the script again,**
       uninstalling programs you already have installed, or restarting your computer.
