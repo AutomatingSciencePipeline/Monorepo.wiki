@@ -79,15 +79,21 @@ and will also attempt to update python and node packages for you.
 7. Configure the python interpreter via Ctrl+Shift+P `Python: Select Interpreter` and pick `Use Python from 'python.defaultInterpreterPath' setting`
    - Remember, you must have ran the dev-install script (which creates the venv this points to) for this Python install to exist
 
-### Build and Run the Servies
+### Build and Run the Services
+
+Once you have selected one of the below methods for launching the services, follow the [Running an Experiment](./Running-An-Experiment) guide to start interacting with the system.
 
 #### With Docker
 
-You can quickly build the service containers via VSCode Tasks.
+You can quickly build and launch all service containers via VSCode Tasks.
 
 Ctrl+Shift+P -> `Tasks: Run Task` -> `Docker Compose Up (Attached)`
 
-Look at the `.vscode/tasks.json` file to see what commands this runs behind the scenes.
+If you don't want to use VSCode tasks for this, look at the `.vscode/tasks.json` file to see what commands are run behind the scenes.
+
+The Docker Desktop application will tell you what port the frontend is accessible from.
+
+![Docker Desktop screenshot](https://i.imgur.com/W8zJPks.png)
 
 #### Manually
 
