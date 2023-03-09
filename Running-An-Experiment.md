@@ -87,8 +87,27 @@ a = -1
 b = 10.5
 invert = False
 [Strings]
-c = Test String```
+c = Test String
+```
+Any input to the textarea will not be validated so make sure that the information is inputted correctly
 
+Clicking next will bring you to the Post Process page
+![post](https://user-images.githubusercontent.com/23245825/223883336-350b4a7a-f85a-4763-9d52-4cfc33425e20.png)
+There is currently only one post processing option, It generates a Scatter Plot with a line of best fit using the data from the results of the experiment. The dependent and independent variables can be any of the user defined variables or constants. If the You are using Trial Result it can also use the headers for that file, If not result will be the first thing that the trial prints out.
+
+Clicking next will bring up the confirmation page
+![confirmationPage](https://user-images.githubusercontent.com/23245825/223884249-eab24c91-2b8f-43f9-9423-4c9e156e99df.png)
+This contains a json file of what will be passed to the backend you can check it again here.
+Clicking next will bring up the Dispatch Page. Drop the .py or .jar file that you want the experiment to run on and click Dispatch which will start the experiment.
+
+While the system is generating the config files this is what will appear on the dashboard
+![awaitingExpStart](https://user-images.githubusercontent.com/23245825/223901376-b047a2bc-9dc2-40d2-9d0e-6a0185f7f6cb.png)
+
+Once the experiment starts running trials the item on the dashboard will provide; how many trials are to be run, how many trials have been run so far, the number of successes and failures, and an estimation of how long it will take the experiment to complete.
+![experimentInProgress](https://user-images.githubusercontent.com/23245825/223901627-d4cffa39-a6da-4621-b659-bed8f6806a53.png)
+
+
+   
 
 
 
