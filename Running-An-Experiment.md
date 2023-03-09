@@ -67,12 +67,22 @@ Clicking next will bring you to the parameter input page
 
 ![parameterPage](https://user-images.githubusercontent.com/23245825/223881744-33f91bb3-0eb1-44dd-bff2-4bb2964be5a1.png)
 There are 4 supported parameter types; Integers, Floats, Strings, and Booleans. Strings and booleans are treated as constants and are not iterated upon.
+* Integers and floats have 4 fields, default, min, max, and step. default is the default value the variable will have when not being iterated. min, max, and step determine how the variable will be iterated.
 
-To add a parameter to the experiment click on the box that contains the type of parameter. This will add a form item that you can enter more information into like so.
+To add a parameter to the experiment click on the box that contains the desired type of parameter. This will add a form item that you can enter more information into like so.
 
-![EmptyParams](https://user-images.githubusercontent.com/23245825/207173344-4cace7e6-58f0-4c1f-9291-febfea75a4f1.png)
+![emptyParams](https://user-images.githubusercontent.com/23245825/223882117-d28d2a96-c3af-425b-97cb-16005c3b7a42.png)
 You can then enter in the required information.
-Once you have your desired parameters, click the next button to pull up the confirmation page. Clicking next again will bring up a page that contains a dropzone, when you are ready to run your experiment drag your experiment file into the dropzone and click dispatch.
+
+Here's an example of a filled parameter page
+![image](https://user-images.githubusercontent.com/23245825/223882365-97057fe0-9e48-49ec-bcd4-8ddc88661b02.png)
+
+Once you have entered your parameter information, clicking next will bring you to the user defined constants page.
+
+
+
+Once you have your desired parameters, click the next button to pull up the confirmation page. Clicking next again will bring up a page that contains a 
+dropzone, when you are ready to run your experiment drag your experiment file into the dropzone and click dispatch.
 
 Afterwards a new item will appear on the home page. once the experiment is concluded a button to download the results of the experiment will appear along with the amount of successes and failures.
 If you specified a File Output there will also be a separate button to download a zip of each file output from the experiment runs
