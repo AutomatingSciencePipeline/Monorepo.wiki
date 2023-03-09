@@ -127,6 +127,8 @@ To install new dev dependencies use the `--dev` flag, for example, `pipenv insta
 
 The lockfile should be updated automatically when you use `pipenv install`, but in case you need to make one manually, use `pipenv lock`.
 
+If you encounter a merge conflict on Pipfile.lock, regenerate a new copy via `pipenv lock` (see [here](https://github.com/pypa/pipenv/issues/1389#issuecomment-423296700) and [here](https://dev.to/rrees/resolving-git-conflicts-in-pipenv-lockfiles-2g03))
+
 ### pylint (linter)
 
 The config file for this is currently in repo root
