@@ -2,6 +2,9 @@
 
 This section covers how to, as a user of the Automating Science Project system, with an instance of the system already running, run an experiment and view its output.
 
+Definitions:
+* Trial: A run of submitted code with a config file
+
 If you need a local copy the system, view the [User guide](./User-Guide).
 
 ## Prepare your Code
@@ -48,13 +51,22 @@ When First logged in this should be what you see.
 ![landing page](https://user-images.githubusercontent.com/23245825/201237091-42cd26fa-8649-4ecb-9386-bbabc3a85a01.PNG)
 
 To start an experiment click the blue 'new experiment' button on the top left corner on the page.
-This should bring up the parameter editing page.
+This should bring up the Experiment Information page.
 
-![parampage](https://user-images.githubusercontent.com/23245825/207173048-94b05c8c-9f7e-4392-a31b-bcef1f8877d6.png)
+![informationStep](https://user-images.githubusercontent.com/23245825/223880912-8f234bb7-0958-4a04-ad18-81bd33d3b9cc.png)
 
-If your project outputs a file as it's result specify the name of the file in the File Output textbox so that the system knows how to find it
-The system currently supports 4 types of parameters: Integers, Floats, Booleans, and String.
-String values are treated as constants, and are not iterated on.
+Field Specifications
+* If your project creates an extra file as its result specify the name and extension of the file in the Extra Trial File textbox so that the system knows how to find it. (This can be the same as Trial Result)
+* If your project creates a two line csv file to store the output of the trial specify the name and extension of the csv file in the Trial Result textbox. (This can be the same as Extra Trial File)
+* If you want to store any system prints from a trial keep the Keep Logs checkbox checked, otherwise uncheck it.
+
+Here's an example of a filled out information page
+![filledInformationPage](https://user-images.githubusercontent.com/23245825/223881669-9d3790fa-115b-498b-9751-346b6047820f.png)
+
+Clicking next will bring you to the parameter input page
+
+![parameterPage](https://user-images.githubusercontent.com/23245825/223881744-33f91bb3-0eb1-44dd-bff2-4bb2964be5a1.png)
+There are 4 supported parameter types; Integers, Floats, Strings, and Booleans. Strings and booleans are treated as constants and are not iterated upon.
 
 To add a parameter to the experiment click on the box that contains the type of parameter. This will add a form item that you can enter more information into like so.
 
