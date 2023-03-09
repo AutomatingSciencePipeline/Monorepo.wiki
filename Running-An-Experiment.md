@@ -115,15 +115,6 @@ An example of a completed experiment can be seen here
 
 If you wish to run the same experiment again while changing parameters you can click on "Copy Experiment" and it will open up a new experiment window with the values from the previous experiment copied over.
 
-
-   
-
-Once you have your desired parameters, click the next button to pull up the confirmation page. Clicking next again will bring up a page that contains a 
-dropzone, when you are ready to run your experiment drag your experiment file into the dropzone and click dispatch.
-
-Afterwards a new item will appear on the home page. once the experiment is concluded a button to download the results of the experiment will appear along with the amount of successes and failures.
-If you specified a File Output there will also be a separate button to download a zip of each file output from the experiment runs
-
 ## Known bugs
 
-* the home page can occasionally be finnicky with updating when new experiments are ran, a refresh of the page should fix that
+* Currently if something catastrophically goes wrong and the experiment cannot continue the user is not notified. So if an experiment is stuck on "Experiment Awaiting Start" or stuck on a trial run for a long period of time it is likely that the experiment has crashed. This is currently being addressed and should be fixed in the future.
