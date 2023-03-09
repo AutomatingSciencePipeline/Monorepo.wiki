@@ -75,10 +75,10 @@ To add a parameter to the experiment click on the box that contains the desired 
 You can then enter in the required information.
 
 Here's an example of a filled parameter page
-![image](https://user-images.githubusercontent.com/23245825/223882365-97057fe0-9e48-49ec-bcd4-8ddc88661b02.png)
+![filledParams](https://user-images.githubusercontent.com/23245825/223882365-97057fe0-9e48-49ec-bcd4-8ddc88661b02.png)
 
 Once you have entered your parameter information, clicking next will bring you to the user defined constants page.
-![constsPage]https://user-images.githubusercontent.com/23245825/223882904-ae4646b3-bcd8-417a-9f74-143c67092bea.png)
+![constsPage](https://user-images.githubusercontent.com/23245825/223882904-ae4646b3-bcd8-417a-9f74-143c67092bea.png)
 On this page you can define the values for the variables that do not need to be iterated upon. You must input information into the text area like it is a .ini or .config file like so
 ```ini
 [const]
