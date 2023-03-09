@@ -104,7 +104,7 @@ While the system is generating the config files this is what will appear on the 
 ![awaitingExpStart](https://user-images.githubusercontent.com/23245825/223901376-b047a2bc-9dc2-40d2-9d0e-6a0185f7f6cb.png)
 
 Once the experiment starts running trials the item on the dashboard will provide; how many trials are to be run, how many trials have been run so far, the number of successes and failures, and an estimation of how long it will take the experiment to complete.
-![experimentInProgress](https://user-images.githubusercontent.com/23245825/223901627-d4cffa39-a6da-4621-b659-bed8f6806a53.png)
+![experimentInProgress](https://user-images.githubusercontent.com/23245825/223901790-f6476518-b0bf-4745-814a-c621dc564ac3.png)
 
 
    
