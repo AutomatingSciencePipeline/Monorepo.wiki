@@ -100,6 +100,8 @@ Clicking next will bring up the confirmation page
 This contains a json file of what will be passed to the backend you can check it again here.
 Clicking next will bring up the Dispatch Page. Drop the .py or .jar file that you want the experiment to run on and click Dispatch which will start the experiment.
 
+## Experiment is Running
+
 While the system is generating the config files this is what will appear on the dashboard
 ![awaitingExpStart](https://user-images.githubusercontent.com/23245825/223901376-b047a2bc-9dc2-40d2-9d0e-6a0185f7f6cb.png)
 
