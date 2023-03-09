@@ -106,10 +106,17 @@ While the system is generating the config files this is what will appear on the 
 Once the experiment starts running trials the item on the dashboard will provide; how many trials are to be run, how many trials have been run so far, the number of successes and failures, and an estimation of how long it will take the experiment to complete.
 ![experimentInProgress](https://user-images.githubusercontent.com/23245825/223901790-f6476518-b0bf-4745-814a-c621dc564ac3.png)
 
+Once the experiment has completed you will be able to download the result.csv from the "Download Results" button which contains the output and the configuration used to get said result for each trial run. 
+
+If you had an extra file produced by the experiment, chose to keep the logs from the experiment, or chose to do any post processing, you will also be able to download a zip containing those files.
+
+An example of a completed experiment can be seen here
+![image](https://user-images.githubusercontent.com/23245825/223902650-ed63760d-ce95-4f57-a571-a38dda141848.png)
+
+If you wish to run the same experiment again while changing parameters you can click on "Copy Experiment" and it will open up a new experiment window with the values from the previous experiment copied over.
+
 
    
-
-
 
 Once you have your desired parameters, click the next button to pull up the confirmation page. Clicking next again will bring up a page that contains a 
 dropzone, when you are ready to run your experiment drag your experiment file into the dropzone and click dispatch.
