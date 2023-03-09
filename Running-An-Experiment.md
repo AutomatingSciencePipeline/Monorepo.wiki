@@ -78,6 +78,17 @@ Here's an example of a filled parameter page
 ![image](https://user-images.githubusercontent.com/23245825/223882365-97057fe0-9e48-49ec-bcd4-8ddc88661b02.png)
 
 Once you have entered your parameter information, clicking next will bring you to the user defined constants page.
+![constsPage]https://user-images.githubusercontent.com/23245825/223882904-ae4646b3-bcd8-417a-9f74-143c67092bea.png)
+On this page you can define the values for the variables that do not need to be iterated upon. You must input information into the text area like it is a .ini or .config file like so
+```ini
+[const]
+a = -1
+;test comment
+b = 10.5
+invert = False
+[Strings]
+c = Test String```
+
 
 
 
