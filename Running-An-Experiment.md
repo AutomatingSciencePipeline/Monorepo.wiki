@@ -3,6 +3,7 @@
 This section covers how to, as a user of the Automating Science Project system, with an instance of the system already running, run an experiment and view its output.
 
 Definitions:
+
 * Trial: A run of submitted code with a config file
 
 If you need a local copy the system, view the [User guide](./User-Guide).
@@ -12,6 +13,7 @@ If you need a local copy the system, view the [User guide](./User-Guide).
 > Spring 2023: Currently, the system only accepts single file python projects or Java .jar applications that have a single return value or output to a two line result csv file.
 
 ### Python
+
 A sample script for Python can be found [in the repository](https://github.com/AutomatingSciencePipeline/Monorepo/blob/main/scripts/proof_of_concept/addNumsforConfig.py).
 
 Before running submitting an experiment to the system modify your code so that it accepts the location of a .ini config file as a command line argument to get access to experiment parameters, also have your file print out the return value to the command line.
@@ -28,10 +30,12 @@ gl = 1
 mr = 0.2
 s = 1
 ```
+
 ### Java
+
 A sample script for Java can be found [in the repository](https://github.com/AutomatingSciencePipeline/Monorepo/blob/main/scripts/proof_of_concept/AddNumsJavaFiles).
 
-Similarly to Python configure your Java project to accept the location of a properties config file as a command line argument to get access to experiment parameters, also have your file print out the return value to the command line. 
+Similarly to Python configure your Java project to accept the location of a properties config file as a command line argument to get access to experiment parameters, also have your file print out the return value to the command line.
 
 Set up your code such that it will accept a .properties config file in the form of
 
@@ -56,6 +60,7 @@ This should bring up the Experiment Information page.
 ![informationStep](https://user-images.githubusercontent.com/23245825/223880912-8f234bb7-0958-4a04-ad18-81bd33d3b9cc.png)
 
 Field Specifications
+
 * If your project creates an extra file as its result specify the name and extension of the file in the Extra Trial File textbox so that the system knows how to find it. (This can be the same as Trial Result)
 * If your project creates a two line csv file to store the output of the trial specify the name and extension of the csv file in the Trial Result textbox. (This can be the same as Extra Trial File)
 * If you want to store any system prints from a trial keep the Keep Logs checkbox checked, otherwise uncheck it.
@@ -67,6 +72,7 @@ Clicking next will bring you to the parameter input page
 
 ![parameterPage](https://user-images.githubusercontent.com/23245825/223881744-33f91bb3-0eb1-44dd-bff2-4bb2964be5a1.png)
 There are 4 supported parameter types; Integers, Floats, Strings, and Booleans. Strings and booleans are treated as constants and are not iterated upon.
+
 * Integers and floats have 4 fields, default, min, max, and step. default is the default value the variable will have when not being iterated. min, max, and step determine how the variable will be iterated.
 
 To add a parameter to the experiment click on the box that contains the desired type of parameter. This will add a form item that you can enter more information into like so.
@@ -80,6 +86,7 @@ Here's an example of a filled parameter page
 Once you have entered your parameter information, clicking next will bring you to the user defined constants page.
 ![constsPage](https://user-images.githubusercontent.com/23245825/223882904-ae4646b3-bcd8-417a-9f74-143c67092bea.png)
 On this page you can define the values for the variables that do not need to be iterated upon. You must input information into the text area like it is a .ini or .config file like so
+
 ```ini
 [const]
 a = -1
@@ -89,6 +96,7 @@ invert = False
 [Strings]
 c = Test String
 ```
+
 Any input to the textarea will not be validated so make sure that the information is inputted correctly
 
 Clicking next will bring you to the Post Process page
@@ -108,7 +116,7 @@ While the system is generating the config files this is what will appear on the 
 Once the experiment starts running trials the item on the dashboard will provide; how many trials are to be run, how many trials have been run so far, the number of successes and failures, and an estimation of how long it will take the experiment to complete.
 ![experimentInProgress](https://user-images.githubusercontent.com/23245825/223901790-f6476518-b0bf-4745-814a-c621dc564ac3.png)
 
-Once the experiment has completed you will be able to download the result.csv from the "Download Results" button which contains the output and the configuration used to get said result for each trial run. 
+Once the experiment has completed you will be able to download the result.csv from the "Download Results" button which contains the output and the configuration used to get said result for each trial run.
 
 If you had an extra file produced by the experiment, chose to keep the logs from the experiment, or chose to do any post processing, you will also be able to download a zip containing those files.
 
