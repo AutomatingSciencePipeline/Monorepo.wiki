@@ -57,6 +57,14 @@ This section contains information that we think will be valuable to the third te
   - Ethics Assignment
   - Engineering Standards Assignment
   - WK10 final document submission and individual performance reviews
+- Docker ARG/.env/env-file/ENV disambiguation and scope
+  - <https://vsupalov.com/docker-arg-env-variable-guide>
+  - <https://stackoverflow.com/questions/40454470/how-can-i-use-a-variable-inside-a-dockerfile-cmd>
+- Docker multi-stage builds and compose extending to reuse the same dockerfile and compose for dev and prod
+  - <https://docs.docker.com/build/building/multi-stage/#before-multi-stage-builds>
+  - <https://docs.docker.com/compose/extends/>
+  - <https://stackoverflow.com/questions/53093487/multi-stage-build-in-docker-compose>
+  - <https://stackoverflow.com/questions/52701772/how-to-implement-dockerfile-inheritance>
 
 ## Third Team
 
