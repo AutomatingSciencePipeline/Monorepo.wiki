@@ -114,8 +114,10 @@ Alternatively, instead of using Docker to host each service, you could also run 
 1. Open a bash terminal to the `/apps/backend` directory
 2. Activate the python virtual environment created by the setup script.
    - In bash: `source ./.venv/scripts/activate`
-3. Execute the last line of `frontend.Dockerfile`, which should be similar to `flask run --host=0.0.0.0 -p 5050`
+3. Execute the CMD line of `backend.Dockerfile` (but not the text CMD)
+   - There may be one for production and one for development; pick between them depending on what you're doing
    - You'll need a copy of the env file located in the backend folder. This should have already been set up for you by the dev install script. You can run the install script again to replace the copy in the backend folder with your copy in the repo root.
+   - You may need to manually fill in arguments ex. `$BACKEND_PORT` with their values from the env file
 
 ##### Launch the Frontend portion
 
@@ -128,7 +130,9 @@ Alternatively, instead of using Docker to host each service, you could also run 
 ###### Run Frontend via Command Line
 
 1. Open a terminal to the `/apps/frontend` directory
-2. Execute the last line of `frontend.Dockerfile`, which should be similar to `npm run dev`
+2. Execute the CMD line of `frontend.Dockerfile` (but not the text CMD).
+   - There may be one for production and one for development; pick between them depending on what you're doing
+   - You may need to manually fill in arguments ex. `$BACKEND_PORT` with their values from the env file
 
 ## Running with Devcontainers
 
