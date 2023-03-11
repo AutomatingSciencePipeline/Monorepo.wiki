@@ -87,7 +87,11 @@ Once you have selected one of the below methods for launching the services, foll
 
 You can quickly build and launch all service containers via VSCode Tasks.
 
-Ctrl+Shift+P -> `Tasks: Run Task` -> `Docker Compose Up (Attached)`
+Ctrl+Shift+P -> `Tasks: Run Task` -> `DEVELOPMENT Docker Compose Up (Attached)`
+
+This supports enable hot reloading for the backend. TODO - hot reloading for the frontend.
+
+Run the PRODUCTION task instead to simulate a production environment.
 
 If you don't want to use VSCode tasks for this, look at the `.vscode/tasks.json` file to see what commands are run behind the scenes.
 
