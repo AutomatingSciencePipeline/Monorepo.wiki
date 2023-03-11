@@ -62,7 +62,7 @@ The file should be named exactly `.env` (no file name, file extension of `env`) 
 
 TODO This section will provide an overview of the steps needed to set up a totally separate version of the project that does not need our `.env` file, in case the user doesn't want to be linked to our own hosted resources.
 
-There is an `.env.example` file in the root of the repo that explains the purpose of each field.
+There is an `.example.env` file in the root of the repo that explains the purpose of each field.
 
 Notes about what services will need to be set up:
 
