@@ -89,13 +89,13 @@ You can quickly build and launch all service containers via VSCode Tasks.
 
 Ctrl+Shift+P -> `Tasks: Run Task` -> `DEVELOPMENT Docker Compose Up (Attached)`
 
-This supports enable hot reloading for the backend. TODO - hot reloading for the frontend.
+This supports enable hot reloading for the backend and frontend. The frontend's hot reloading is really slow at first but gets better after its first builds are done.
 
-Run the PRODUCTION task instead to simulate a production environment.
+Run the `PRODUCTION` task instead to simulate a production environment.
 
-If you don't want to use VSCode tasks for this, look at the `.vscode/tasks.json` file to see what commands are run behind the scenes.
+If you don't want to use VSCode tasks to start the commands this, look at the `.vscode/tasks.json` file to see what commands are run behind the scenes.
 
-The Docker Desktop application will tell you what port the frontend is accessible from.
+The Docker Desktop application will tell you what port the frontend is accessible from, but it should match the port specified in your env file.
 
 ![Docker Desktop screenshot](https://i.imgur.com/W8zJPks.png)
 
@@ -103,9 +103,9 @@ The Docker Desktop application will tell you what port the frontend is accessibl
 
 Alternatively, instead of using Docker to host each service, you could also run them on your local machine with the directions below.
 
-##### Launch the Backend portion
+> Warning: There might be some dependencies of experiments or the system that don't work on windows. We usually run it in (linux) containers so do this at your own risk of time loss and troubleshooting nightmares.
 
-> Warning: There might be some python dependencies of experiments or the system that don't work on windows. We usually run it in a (linux) container so do this at your own risk of time loss and troubleshooting nightmares.
+##### Launch the Backend portion
 
 ###### Run Backend via VSCode Run and Debug
 
@@ -118,7 +118,7 @@ Alternatively, instead of using Docker to host each service, you could also run 
 1. Open a bash terminal to the `/apps/backend` directory
 2. Activate the python virtual environment created by the setup script.
    - In bash: `source ./.venv/scripts/activate`
-3. Execute the CMD line of `backend.Dockerfile` (but not the text CMD)
+3. Execute the CMD line of `backend.Dockerfile` (but not the text CMD itself)
    - There may be one for production and one for development; pick between them depending on what you're doing
    - You'll need a copy of the env file located in the backend folder. This should have already been set up for you by the dev install script. You can run the install script again to replace the copy in the backend folder with your copy in the repo root.
    - You may need to manually fill in arguments ex. `$BACKEND_PORT` with their values from the env file
@@ -134,9 +134,8 @@ Alternatively, instead of using Docker to host each service, you could also run 
 ###### Run Frontend via Command Line
 
 1. Open a terminal to the `/apps/frontend` directory
-2. Execute the CMD line of `frontend.Dockerfile` (but not the text CMD).
-   - There may be one for production and one for development; pick between them depending on what you're doing
-   - You may need to manually fill in arguments ex. `$BACKEND_PORT` with their values from the env file
+2. Run `npm run dev` for the development server.
+   - The production server is complicated; it takes place in multiples stages in `frontend.Dockerfile`
 
 ## Running with Devcontainers
 
