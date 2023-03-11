@@ -75,7 +75,7 @@ Notes about what services will need to be set up:
 Once you have the above taken care of, you can use Docker to spin up a copy of the system.
 
 1. Open a terminal in Monorepo root folder (`Monorepo/`)
-1. Run `docker-compose up --build`
+1. Run `docker compose up --build`
    - This will start up the Docker Compose for the project, which will turn on the backend, frontend, and database (TODO MongoDb container).
    - Optionally use the flag `-d` to detach it from the terminal window, which means Docker will keep running even when the terminal is closed.
    - If you see an error message like `open //./pipe/docker_engine: The system cannot find the file specified` you probably don't have Docker started.
@@ -119,7 +119,7 @@ You can view the logs or output of a specific docker container by clicking on it
 
 To stop the system, you must shut down the docker containers. There are a few ways to do this:
 
-- In the repo root, run the command `docker-compose down`
+- In the repo root, run the command `docker compose down`
 - If you did not use the `-d` flag when starting the docker compose, using `Ctrl+C` will shut down the compose and containers.
 - Use the Docker Desktop user interface 'Stop' button on the collection
 
