@@ -169,6 +169,8 @@ If you want to stop using the container for some reason, you should delete all d
 
 - VSCode says: "Docker returned an error. Make sure the Docker daemon is running and select an option how to proceed."
   - You probably have Docker off. Re-open Docker Desktop so it starts its background process again, then press Retry on the VSCode popup
+- `Error response from daemon: driver failed programming external connectivity on endpoint glados-mongodb (af0293d74d69643342266883ec30ba50e10df928e3a7d94c3283cbaad888eff9): Bind for 0.0.0.0:27017 failed: port is already allocated`
+  - You probably have another MongoDB instance running on your machine, and it could also be configured to auto-start. Kill it and try again.
 - Further troubleshooting
   - <https://docs.docker.com/desktop/troubleshoot/overview/>
 
