@@ -11,12 +11,12 @@
 </details>
 
 <details>
-<summary>Developers: Contributing</summary>
+<summary>Developers</summary>
 
 * [Contributing Guidelines](./Contributing)
 * [Developer Setup Guide](./Dev-Guide)
 * [Repository Guide](./Repository-Guide)
-* [Connecting to the GLADOS Server](./Connecting-To-Glados)
+* [GLADOS Server Maintenance](./Connecting-To-Glados)
 
 </details>
 
