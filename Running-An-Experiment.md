@@ -72,6 +72,14 @@ After editing your Java project, export it into a .jar file.
 
 A good guide on how to do so in IntelliJ can be found [here](https://www.jetbrains.com/help/idea/compiling-applications.html)
 
+### Both
+Set up you code to output to a two line csv that consists of headers and results like so
+
+```csv
+Header1, Header2
+Result1, Result2
+```
+
 Once you're ready, proceed to [Uploading to the System](#uploading-to-the-system).
 
 ## Uploading to the System
@@ -91,8 +99,8 @@ TODO we should add this kind of info as hover-tooltip-helpers near each field so
 
 Field Specifications:
 
+* **Trial Result (This field is required):** If your project creates a two-line csv file to store the output of the trial, specify the name and extension of the csv file in the Trial Result textbox. (This can be the same as Extra Trial File)
 * **Trial Extra File:** If your project creates an extra file as its result, specify the name and extension of the file in the Extra Trial File textbox so that the system knows how to find it. (This can be the same as Trial Result)
-* **Trial Result:** If your project creates a two-line csv file to store the output of the trial, specify the name and extension of the csv file in the Trial Result textbox. (This can be the same as Extra Trial File)
 * **Keep Logs**: If you want to store any system prints from a trial, leave this checked, otherwise uncheck it.
 
 Here's an example of a filled out information page:
@@ -141,9 +149,9 @@ Any input to the textarea will not be validated, so make sure that the data is f
 
 Clicking next will bring you to the Post Process page:
 
-![post](https://user-images.githubusercontent.com/23245825/223883336-350b4a7a-f85a-4763-9d52-4cfc33425e20.png)
+![postProcess](https://user-images.githubusercontent.com/23245825/223883336-350b4a7a-f85a-4763-9d52-4cfc33425e20.png)
 
-There is currently only one post processing option: it generates a Scatter Plot with a line of best fit using the data from the results of the experiment. The dependent and independent variables can be any of the user defined variables or constants. If the you are using Trial Result it can also use the headers for that file, if not result will be the first thing that the trial prints out.
+There is currently only one post processing option: it generates a Scatter Plot with a line of best fit using the data from the results of the experiment. The dependent and independent variables can be any of the user defined variables or constants. You can also use any of the headers that are defined in the TrialResults csv
 
 Clicking next will bring up the confirmation page:
 
@@ -168,7 +176,7 @@ If you had an extra file produced by the experiment, chose to keep the logs from
 
 An example of a completed experiment can be seen here:
 
-![image](https://user-images.githubusercontent.com/23245825/223902650-ed63760d-ce95-4f57-a571-a38dda141848.png)
+![completedExperiment](https://user-images.githubusercontent.com/23245825/223902650-ed63760d-ce95-4f57-a571-a38dda141848.png)
 
 If you wish to run the same experiment again while changing parameters you can click on "Copy Experiment" and it will open up a new experiment window with the values from the previous experiment copied over.
 
