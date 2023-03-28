@@ -73,10 +73,11 @@ After editing your Java project, export it into a .jar file.
 A good guide on how to do so in IntelliJ can be found [here](https://www.jetbrains.com/help/idea/compiling-applications.html)
 
 ### Both
-Set up you code to output to a two line csv that consists of headers and results like so
+
+Set up your code to output to a two-line csv that consists of headers and results like so
 
 ```csv
-Header1, Header2
+HeaderFor1, HeaderFor2
 Result1, Result2
 ```
 
