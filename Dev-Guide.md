@@ -93,7 +93,7 @@ This supports enable hot reloading for the backend and frontend. The frontend's 
 
 Run the `PRODUCTION` task instead to simulate a production environment.
 
-If you don't want to use VSCode tasks to start the commands this, look at the `.vscode/tasks.json` file to see what commands are run behind the scenes.
+If you don't want to use VSCode tasks to start the commands, look at the `.vscode/tasks.json` file to see what commands are run behind the scenes.
 
 The Docker Desktop application will tell you what port the frontend is accessible from, but it should match the port specified in your env file.
 
