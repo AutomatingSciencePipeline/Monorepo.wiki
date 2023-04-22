@@ -58,23 +58,33 @@ Glados server is a linux host
 
 ## Frontend
 
-### Next.js
-
-We're using it because the past team was.
-
-Framework on top of React
-
-Offers a bunch of optimization stuff like server-side componenets that we aren't really using
-
 ### Typescript
 
 Javascript but better
 
 Type safety, can get kinda annoying, but catches a lot of mistakes at editor time rather than runtime
 
+### Next.js
+
+We're using it because the past team was.
+
+Framework built on top of React
+
+Offers a bunch of optimization stuff like server-side componenets that we aren't really using
+
+### Node.js
+
+Server-side javascript, the frontend web server is implemented using this
+
+Required by Next.js
+
+The version of Node.js installed by the dev install script is set in `variables.sh`
+
 ### Node Version Manager (and its windows variant)
 
-Installs Node for you without conflicting with other installs on your machine. Dev setup script should handle it for you.
+Installs Node for you without conflicting with other installs on your machine.
+
+Dev install script should handle it for you.
 
 ### Node Package Manager NPM
 
@@ -84,7 +94,7 @@ Unclear if using pnpm or yarn would have much of a performance benefit over npm 
 
 #### Updating Project Node Dependencies
 
-TODO migrate to wiki page <https://docs.google.com/document/d/1dTPyqyJV0d6_K5R-NeKyX4dnM5PHDZGoYHW1yeD1CLU/edit>
+TODO @Brian migrate to wiki page <https://docs.google.com/document/d/1dTPyqyJV0d6_K5R-NeKyX4dnM5PHDZGoYHW1yeD1CLU/edit>
 
 ### Mantine forms
 
@@ -104,9 +114,11 @@ It currently serves as the only experiment runner
 
 ### Python (3.8, basic types support)
 
+The version of Python installed by the dev install script is set in `variables.sh`
+
 ### Pyenv
 
-We use `Pyenv` to install python on the host machine, the dev setup script will handle it for you.
+We use `Pyenv` to install python on the host machine, the dev install script will handle it for you.
 
 ### Pipenv and dependencies
 
@@ -153,9 +165,13 @@ Ideally this will be removed from the system eventually because it is not open s
 
 Free plan
 
-Client is a firebase console admin and can add/remove people.
+Our client is a firebase console admin and can add/remove people on the project.
 
 <https://console.firebase.google.com/u/0/project/gladosbase/overview>
+
+Replaced self-hosted Supabase used by the past team.
+
+In the interest of getting a running prototype, since deciphering the past team’s Supabase configuration was blocking meaningful progress elsewhere.
 
 ### Authentication
 
@@ -169,13 +185,15 @@ Can't keep everything in here because of storage + read/write usage costs
 
 Some of the data here could be moved to MongoDB
 
-### Storage
+### Firestore
 
-To be replaced with MongoDB
+In the process of being replaced with MongoDB
+
+Holds experiment source code and experiment results/logs for download via the frontend
 
 ## MongoDB Experiment Data Storage
 
-TODO
+TODO @Brian
 
 ## Docker Swarm vs Kubernetes
 
