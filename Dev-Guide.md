@@ -27,7 +27,7 @@ or downloaded via its [marketplace page](https://marketplace.visualstudio.com/it
 
 ## Info on Development Containers
 
-> Note - as of Winter Quarter 2022, the devcontainers system is not fully working yet, so go with the Without Devcontainers approach.
+> Note - as of Spring Quarter 2022, the devcontainers system is not fully working yet, so go with the Without Devcontainers approach.
 
 <details>
 <summary>Info on Devcontainers vs Without</summary>
