@@ -52,7 +52,9 @@ you'll be in your own user directory.
 
 Change directly to the folder the repository is in by making sure the cd command starts with a forward slash:
 
-`cd /usr/local/bin/github/Monorepo`
+```bash
+cd /usr/local/bin/github/Monorepo
+```
 
 ### Update the .env File
 
@@ -65,9 +67,11 @@ and copying the contents of the `.env` file on your machine into the `.env` file
 
 ### Option 1: Run the Restart Script
 
-Run `sudo bash deployed-restart.sh`
-
 This script will handle the update process for you.
+
+```bash
+sudo bash deployed-restart.sh
+```
 
 You should see a status report confirming the three containers glados-frontend, glados-backend, and glados-mongodb are running.
 Connect to <http://glados.csse.rose-hulman.edu> on your machine (connected to the Rose-Hulman network) to ensure that the frontend server is reachable.
@@ -78,21 +82,29 @@ Alternatively, you can use the commands below.
 
 Stop all running containers:
 
-`docker ps -aq | xargs docker stop | xargs docker rm`
+```bash
+docker ps -aq | xargs docker stop | xargs docker rm
+```
 
 (learn how that command works [here](https://www.cloudbees.com/blog/docker-how-to-stop-and-remove-all-containers-at-once))
 
 Pull the latest files from the git repo:
 
-`git pull`
+```bash
+git pull
+```
 
 Build the containers again (with the files you git pulled earlier):
 
-`sudo docker compose up --build -d`
+```bash
+sudo docker compose up --build -d
+```
 
 Check if they're running successfully:
 
-`docker ps -a`
+```bash
+docker ps -a
+```
 
 You should see a status report confirming the three containers glados-frontend, glados-backend, and glados-mongodb are running.
 Connect to <http://glados.csse.rose-hulman.edu> on your machine (connected to the Rose-Hulman network) to ensure that the frontend server is reachable.
