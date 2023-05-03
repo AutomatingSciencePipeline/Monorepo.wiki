@@ -73,10 +73,7 @@ This script will handle the update process for you.
 sudo bash deployed-restart.sh
 ```
 
-You should see a status report confirming the three containers glados-frontend, glados-backend, and glados-mongodb are running.
-Connect to <http://glados.csse.rose-hulman.edu> on your machine (connected to the Rose-Hulman network) to ensure that the frontend server is reachable.
-
-You should check the logs of each container via `docker logs <container name>` to see if they report any errors after restarting.
+Continue to the [After Updating](#after-updating) section.
 
 ### Option 2: Run the Commands Manually
 
@@ -108,8 +105,14 @@ Check if they're running successfully:
 docker ps -a
 ```
 
+Continue to the [After Updating](#after-updating) section.
+
+### After Updating
+
 You should see a status report confirming the three containers glados-frontend, glados-backend, and glados-mongodb are running.
 Connect to <http://glados.csse.rose-hulman.edu> on your machine (connected to the Rose-Hulman network) to ensure that the frontend server is reachable.
+
+You should check the logs of each container via `docker logs <container name>` to see if they report any errors after restarting.
 
 ## Viewing Logs
 
