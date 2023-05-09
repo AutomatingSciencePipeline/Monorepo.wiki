@@ -39,3 +39,17 @@ TODO this doesn't actually update it
 Run `bash dev-install.sh` to update dependencies, including the browserslist database.
 
 TODO `npx update-browserslist-db@latest`?
+
+## Error: While importing 'app', an ImportError was raised
+
+This is an annoying error to troubleshoot.
+The message so vague because flask is the "thing" running our code, not python directly.
+More info: <https://stackoverflow.com/a/71669914/12693560>
+
+A few approaches to finding the actual error:
+
+- Use the VSCode Run and Debug task "Debug Backend" to have Flask run the file on your local machine with the debugger attached, which will let you see the error stacktrace
+  - Example: ![ImageExample](https://i.imgur.com/WfTgUG0.png)
+- Manually run the python file on your local machine (instead of having Flask run it for you)
+  - The VSCode Run and Debug task "Python: Current File (in Backend App)" can help with this
+- Add a ton of logging calls to the top of `app.py` so you can tell how "far it gets" and track down which import is causing the problem
