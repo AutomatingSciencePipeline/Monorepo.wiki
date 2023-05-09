@@ -34,6 +34,39 @@ Github Milestones system used to keep track of when tasks are supposed to be due
 
 We are using a monorepo partly because Milestones are repo-specific
 
+## GitHub Actions Continuous Integration
+
+You can learn more about CI's relevance to our repo here: [Understanding GitHub CI](./GitHub-CI-Quick-Links).
+
+This section explains each of the files in our repo's `/.github/workflows` folder and why they exist.
+
+### node-test.yml
+
+Success is required before PRs can be merged into main.
+
+- Ensures there are no compile errors
+- Runs ESLint (code style and bug early detection)
+- Performs typescript type checking (bug early detection)
+- Runs our unit tests
+
+### python-test.yml
+
+Success is required before PRs can be merged into main.
+
+- Ensures there are no compile errors
+- Runs pylint (code style and bug early detection)
+- Runs our unit tests
+
+### docker.yml
+
+Success is required before PRs can be merged into main.
+
+Ensures that the production docker images can be built successfully.
+
+### stale.yml
+
+Posts a comment and applies a label to our GitHub issues if we haven't modified them in a while.
+
 ## Repo Setup
 
 TODO Talk about why the bash setup scripts exist and why devcontainers only half worked (the editor side needs ALL dependencies of every component installed for editor tooling to work)
