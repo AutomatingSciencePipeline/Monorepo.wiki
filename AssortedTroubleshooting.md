@@ -53,3 +53,13 @@ A few approaches to finding the actual error:
 - Manually run the python file on your local machine (instead of having Flask run it for you)
   - The VSCode Run and Debug task "Python: Current File (in Backend App)" can help with this
 - Add a ton of logging calls to the top of `app.py` so you can tell how "far it gets" and track down which import is causing the problem
+
+## Docker: Bind for 0.0.0.0:27017 failed: port is already allocated
+
+Make sure that you don't have more than one container trying to use the same port.
+
+Also, make sure something else on your computer isn't using the port.
+
+On windows, in **command prompt, not powershell**: `netstat -ano | find "27017"`
+
+If nothing shows up, try restarting docker desktop.
