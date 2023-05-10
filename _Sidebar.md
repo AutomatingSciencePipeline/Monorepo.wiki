@@ -16,6 +16,7 @@
 * [Contributing Guidelines](./Contributing)
 * [Developer Setup Guide](./Dev-Guide)
 * [Repository Guide](./Repository-Guide)
+* [Testing](./Testing)
 * [GLADOS Server Maintenance](./Connecting-To-Glados)
 * [Assorted Troubleshooting Info](./AssortedTroubleshooting)
 
