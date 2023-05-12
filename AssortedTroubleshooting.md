@@ -63,3 +63,14 @@ Also, make sure something else on your computer isn't using the port.
 On windows, in **command prompt, not powershell**: `netstat -ano | find "27017"`
 
 If nothing shows up, try restarting docker desktop.
+
+## Docker containers stop responding and refuse to be killed or restarted
+
+This glitched state will prevent you from closing Docker Desktop normally because it keeps trying to close containers first.
+
+Terminate WSL via `wsl --shutdown` in powershell.
+Note that this will cause Docker Desktop to stop displaying your containers in the list -
+this is a visual bug only; your container definitions still exist.
+After running the command you'll be able to quit docker desktop normally.
+
+After it fully closes, open it again and it will turn WSL back on as it starts.
