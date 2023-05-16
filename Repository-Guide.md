@@ -127,7 +127,7 @@ Unclear if using pnpm or yarn would have much of a performance benefit over npm 
 
 #### Updating Project Node Dependencies
 
-TODO @Brian migrate to wiki page <https://docs.google.com/document/d/1dTPyqyJV0d6_K5R-NeKyX4dnM5PHDZGoYHW1yeD1CLU/edit>
+See the page [Updating Project Node Dependencies](https://github.com/AutomatingSciencePipeline/Monorepo/wiki/Updating-Project-Node-Dependencies) for more details.
 
 ### Mantine forms
 
