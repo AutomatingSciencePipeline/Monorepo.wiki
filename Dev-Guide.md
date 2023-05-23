@@ -78,6 +78,7 @@ and will also attempt to update python and node packages for you.
    ![Don't Open in Container](https://i.imgur.com/6MooVaJ.png)
 7. Configure the python interpreter via Ctrl+Shift+P `Python: Select Interpreter` and pick `Use Python from 'python.defaultInterpreterPath' setting`
    - Remember, you must have ran the dev-install script (which creates the venv this points to) for this Python install to exist
+   - If this doesn't show up, you don't have the python extension installed. Go back to step 5.
 
 ### Build and Run the Services
 

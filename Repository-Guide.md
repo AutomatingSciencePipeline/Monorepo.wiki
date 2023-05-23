@@ -166,7 +166,9 @@ We're using it instead of `pip freeze` because that approach would need multiple
 
 TODO As described above, we're using `pipenv` to manage python dependencies. Usage info can be found [here](https://pipenv.pypa.io/en/latest/basics/#general-recommendations-version-control).
 
-To install new python dependencies, use `pipenv install` instead of `pip install`.
+To install new python dependencies,
+make sure you're in the backend app folder, then
+use `pipenv install` instead of `pip install`.
 
 To install new dev dependencies use the `--dev` flag, for example, `pipenv install --dev pytest` to add pytest
 
