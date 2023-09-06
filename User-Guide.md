@@ -115,7 +115,7 @@ You can view the logs or output of a specific docker container by clicking on it
 - `level=warning msg="The \"FIREBASE_KEY\" variable is not set. Defaulting to a blank string."`
   - You need to obtain or set up a .env file as described in the section above.
 
-- While building Docker, there might be an exception like this: Error response from daemon: status code not OK but 500: Unhandled exception: SQLITE_CONSTRAINT_UNIQUE (Exception from HRESULT: 0x87AF0813)
+- While building Docker, there might be an exception like this: `Error response from daemon: status code not OK but 500: Unhandled exception: SQLITE_CONSTRAINT_UNIQUE (Exception from HRESULT: 0x87AF0813)`
   - Go to Windows Docker Desktop App > Setting > Resources > File Sharing and add the directory that you have the MonoRepo.
   - Restart your Docker and rebuild it.
   - Check out this [stackoverflow post](https://stackoverflow.com/questions/60754297/docker-compose-failed-to-build-filesharing-has-been-cancelled)
