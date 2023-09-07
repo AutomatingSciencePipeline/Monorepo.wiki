@@ -51,4 +51,16 @@ _**If there are multiple usages of the package you are updating, only change one
 ***
 
 ## Multiple Package Dependencies
-Sometimes, packages are modular and are spread out between multiple packages so that you can opt-in to the ones you need. Unfortunately, because these packages have cross-dependencies, they can’t be internally referenced via aliases. To update these types of dependencies, you have to upgrade the original packages all at once. Change the package version numbers in package.json to the latest one, and fix the bugs that pop up all at once.
+
+Sometimes, packages are modular and are spread out between multiple packages so that you can opt-in to the ones you need. Unfortunately, because these packages have cross-dependencies, they can’t be internally referenced via aliases. To update these types of dependencies, you have to upgrade the original packages all at once. Change the package version numbers in `package.json` to the latest one, and fix the bugs that pop up all at once.
+
+## Updating Node Itself
+
+If you want to update the version of Node.js used by the project, you will need to do the following
+
+- Make sure that the project's node dependencies will still work under that version of Node.js (or just perform the update and see what breaks)
+- Modify `/setup/variables.sh` to contain the right version and run the dev install script again.
+  If the `nvm` commands fail for some reason, try downloading an updated version of node version manager.
+- Modify `/apps/frontend/frontend.Dockerfile` to use the Node base docker image of the right version
+- Modify the `/.github/workflows/node-test.yml` node-version matrix field to the right version
+  (or you'll get) [this error](https://stackoverflow.com/questions/76253884/npm-ci-command-failing-with-cannot-read-property-angular-animations-of-undef)
