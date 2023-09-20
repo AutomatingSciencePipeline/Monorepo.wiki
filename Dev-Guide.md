@@ -9,6 +9,10 @@ This guide contains a short tutorial on getting a local development environment 
 Follow the steps in the [User Guide](https://github.com/AutomatingSciencePipeline/Monorepo/wiki/User-Guide)
 to install Git, Docker, and obtain a local copy of the codebase if you don't already have one.
 
+You can stop once you get to the "Run the System Locally" heading
+since that tells you how to run the Production copy,
+but you want to run a development copy instead.
+
 ### Visual Studio Code
 
 We strongly suggest using Visual Studio Code (VSCode) as your IDE.
@@ -68,8 +72,11 @@ and will also attempt to update python and node packages for you.
 3. Run `bash dev-install.sh` and follow any GUIs or prompts that it makes in the setup process.
     - This could involve **re-opening the shell (to refresh env vars) and running the script again,**
       uninstalling programs you already have installed, or restarting your computer.
-4. Open VSCode and open the repo root folder as a workspace folder
-5. Accept the extension suggestions that the workspace is offering
+4. Open up Docker Desktop, then click the gear icon in the top right to access the settings.
+   - Ensure "Use the WSL 2 based engine" option is checked.
+   - If it isn't, check it, then follow [these directions](https://www.digitalcitizen.life/how-add-or-remove-unwanted-windows-features-programs-or-apps/) to navigate enable the "Windows Subsystem for Linux" Windows Feature if it is not already enabled. Restart your computer, then open Docker Desktop again and follow any prompts it gives you to finish WSL setup.
+5. Open VSCode and open the repo root folder as a workspace folder
+6. Accept the extension suggestions that the workspace is offering
    - If VSCode does not prompt you to install any extensions,
      you can go to the Extensions VSCode tab,
      click the filter button, then select the "Recommended" option
@@ -80,18 +87,20 @@ and will also attempt to update python and node packages for you.
      you can ignore the "Other" section.
 
      ![Workspace Recommended](https://i.imgur.com/V9MqNSe.png)
-6. Decline opening the workspace in a container (since you have chosen the directions path to not use them)
+7. Decline opening the workspace in a container (since you have chosen the directions path to not use them)
 
    ![Don't Open in Container](https://i.imgur.com/6MooVaJ.png)
-7. Configure the python interpreter via Ctrl+Shift+P `Python: Select Interpreter` and pick `Use Python from 'python.defaultInterpreterPath' setting`
+8. Configure the python interpreter via Ctrl+Shift+P `Python: Select Interpreter` and pick `Use Python from 'python.defaultInterpreterPath' setting`
    - Remember, you must have ran the dev-install script (which creates the venv this points to) for this Python install to exist
    - If this doesn't show up, you don't have the python extension installed. Go back to step 5.
-8. Make sure the frontend linter is working
+9. Make sure the frontend linter is working
+   - If the linter isn't working, your editor will not report the errors that the CI will be complain about later down the line.
    - In order to test this, we'll introduce a syntax error and make sure that it reports it as a problem. You can undo this change after you're done.
    - Open `/apps/frontend/pages/_app.tsx`
-   - Add the line `var unused = 'hi';` as shown in the screenshot below and confirm that the same errors are reported
+   - Add the line `var unused = 'hi';` as shown in the screenshot below and confirm that the same 3 errors are reported when you hover over the symbol `unused`.
 
-     ![Intentional Error](https://i.imgur.com/CMhK3ft.png)
+     ![Intentional Error](https://i.imgur.com/6at100I.png)
+   - If you don't see all 3 errors, make sure you have all of the reccommended extensions installed like described in a past step, make sure that you have ran the dev install script, and check the vscode "Output" window (near the terminal) and select "ESLint" from the dropdown and look for errors.
 
 ### Build and Run the Services
 
