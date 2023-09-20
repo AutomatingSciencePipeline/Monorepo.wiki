@@ -75,18 +75,16 @@ Notes about what services will need to be set up:
 Once you have the above taken care of, you can use Docker to spin up a copy of the system.
 
 1. Open a terminal in Monorepo root folder (`Monorepo/`)
-1. Run `docker compose up --build`
-   - This will start up the Docker Compose for the project, which will turn on the backend, frontend, and database (TODO MongoDb container).
+2. Run `docker compose up --build`
+   - This will start up the Docker Compose for the **production version** of the project, which will locally host a backend, frontend, and database for you. As of Fall 2023 it does not host a Firebase instance for you, and the env file you got from the discord will point to the production firebase.
    - Optionally use the flag `-d` to detach it from the terminal window, which means Docker will keep running even when the terminal is closed.
    - If you see an error message like `open //./pipe/docker_engine: The system cannot find the file specified` you probably don't have Docker started.
    - The `--build` flag indicates it should build the containers from scratch. You can exclude this flag from future runs, but you should build again after pulling new code from the repo.
    - If this succeeds, the last message in the console should be similar to: `glados-backend  | Press CTRL+C to quit`
    - If this fails, see the troubleshooting steps below
-1. Go to <http://localhost:3000> (or another address, if the command output reports a different url) in your browser
-   - Pages will be compiled as you visit them, so load times can be a bit long.
-1. Once on the site, sign up for an account or log in.
-
-> Winter Quarter Special Note: The 'Sign up with Google/Twitter/Github' buttons are not yet implemented.
+3. Go to <http://localhost:3000> (or another address, if the command output reports a different url) in your browser
+   - Because you're running the production version, pages should load nearly instantly. The developer version might take a bit to load.
+4. Once on the site, sign up for an account or log in.
 
 Now you are ready to run an experiment.
 
