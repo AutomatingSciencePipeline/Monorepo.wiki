@@ -121,7 +121,7 @@ You can view the logs or output of a specific docker container by clicking on it
 
 - After building the container, you might run into an error `glados-mongodb exited with code 14
 dependency failed to start: container glados-mongodb exited (14)`
-  - Go to docker > Settings > General and check if "User the WSL 2 based engine" checkbox is checked (It should be enabled)
+  - Go to the Docker Desktop application's Settings > General and check if "User the WSL 2 based engine" checkbox is checked (It should be enabled)
 
 ## Shut Down your Local Copy
 
