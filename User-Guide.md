@@ -120,6 +120,9 @@ You can view the logs or output of a specific docker container by clicking on it
   - Restart your Docker and rebuild it.
   - Check out this [stackoverflow post](https://stackoverflow.com/questions/60754297/docker-compose-failed-to-build-filesharing-has-been-cancelled)
 
+- After building the container, you might run into an error `glados-mongodb exited with code 14 
+dependency failed to start: container glados-mongodb exited (14)`
+  - Go to docker > Settings > General and check if "User the WSL 2 based engine" checkbox is checked (It should be enabled)
 
 ## Shut Down your Local Copy
 
