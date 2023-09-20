@@ -71,14 +71,27 @@ and will also attempt to update python and node packages for you.
 4. Open VSCode and open the repo root folder as a workspace folder
 5. Accept the extension suggestions that the workspace is offering
    - If VSCode does not prompt you to install any extensions,
-     you can go to the Extensions VSCode tab and open the "Recommended" collapsible section.
-     Note that this section contains both workspace and VSCode-suggested extensions. You can tell which is which in their hover tooltip or extension page:
-     ![This extension is recommended by users of the current workspace](https://i.imgur.com/ZiHZDVs.png)
+     you can go to the Extensions VSCode tab,
+     click the filter button, then select the "Recommended" option
+     (or you can search `@recommended` in the search).
+     You should now see a "Workspace Reccommendations" section
+     and a "Other Reccommendations" section.
+     Install everything in the "Workspace Reccommendations" section,
+     you can ignore the "Other" section.
+
+     ![Workspace Recommended](https://i.imgur.com/V9MqNSe.png)
 6. Decline opening the workspace in a container (since you have chosen the directions path to not use them)
+
    ![Don't Open in Container](https://i.imgur.com/6MooVaJ.png)
 7. Configure the python interpreter via Ctrl+Shift+P `Python: Select Interpreter` and pick `Use Python from 'python.defaultInterpreterPath' setting`
    - Remember, you must have ran the dev-install script (which creates the venv this points to) for this Python install to exist
    - If this doesn't show up, you don't have the python extension installed. Go back to step 5.
+8. Make sure the frontend linter is working
+   - In order to test this, we'll introduce a syntax error and make sure that it reports it as a problem. You can undo this change after you're done.
+   - Open `/apps/frontend/pages/_app.tsx`
+   - Add the line `var unused = 'hi';` as shown in the screenshot below and confirm that the same errors are reported
+
+     ![Intentional Error](https://i.imgur.com/CMhK3ft.png)
 
 ### Build and Run the Services
 
@@ -90,15 +103,22 @@ You can quickly build and launch all service containers via VSCode Tasks.
 
 Ctrl+Shift+P -> `Tasks: Run Task` -> `DEVELOPMENT Docker Compose Up (Attached)`
 
-This supports enable hot reloading for the backend and frontend. The frontend's hot reloading is really slow at first but gets better after its first builds are done.
-
-Run the `PRODUCTION` task instead to simulate a production environment.
-
 If you don't want to use VSCode tasks to start the commands, look at the `.vscode/tasks.json` file to see what commands are run behind the scenes.
+
+This supports enable hot reloading for the backend and frontend.
+Once the docker containers are built (this will take a while for the first run) you should start seeing log messages from the containers.
 
 The Docker Desktop application will tell you what port the frontend is accessible from, but it should match the port specified in your env file.
 
 ![Docker Desktop screenshot](https://i.imgur.com/W8zJPks.png)
+
+Click on the link shown in the screenshot and it should open a page to the frontend in your browser.
+Once you try to connet, the frontend will start to build for hot reloading.
+
+The frontend's hot reloading is really slow at first but gets better after its first builds are done. It will take **multiple seconds, possibly in excess of 30**, to turn on for the first time.
+While it is building, your browser will be sitting on a blank page still trying to connect. This is normal.
+
+After it finishes loading, you should be taken to the homepage.
 
 #### Manually
 
