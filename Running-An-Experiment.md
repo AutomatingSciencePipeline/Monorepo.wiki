@@ -20,7 +20,7 @@ If you have an account, it should be auto-detected and offer to take you to the 
 
 ## Prepare your Code
 
-> Spring 2023: Currently, the system only accepts single file python projects or Java .jar applications that have a single return value or output to a two line result csv file.
+> Fall 2023: Currently, the system only accepts single file python projects, Java .jar applications that have a single return value or output to a two line result csv file, or Unix-compiled executables (C projects) that output to a two line result csv file.
 
 ### Python
 
@@ -72,7 +72,30 @@ After editing your Java project, export it into a .jar file.
 
 A good guide on how to do so in IntelliJ can be found [here](https://www.jetbrains.com/help/idea/compiling-applications.html)
 
-### Both
+### C
+
+Example experiments written in Java can be found [in the repository](https://github.com/AutomatingSciencePipeline/Monorepo/tree/main/example_experiments/c).
+
+Configure your C project to accept the location of a properties config file as a command line argument to get access to experiment parameters, and have your file print out the return value to the command line.
+
+Set up your code such that it will accept a .ini config file in the form of:
+```ini
+[DEFAULT]
+g = 5
+p = 50
+gl = 1
+mr = 0.2
+s = 1
+```
+To do this, utilizing [this ini parser](https://github.com/benhoyt/inih) works great.
+
+Compile your C project for Unix systems via gcc: 
+```bash
+gcc <your_project_files> <location of ini.c> -o <output file>
+```
+More info can be found [here](https://steffanynaranjo.medium.com/how-to-compile-c-files-with-gcc-step-by-step-5939ab8a6c47)
+
+### All types
 
 Set up your code to output to a two-line csv that consists of headers and results like so
 
