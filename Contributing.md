@@ -31,3 +31,13 @@ You may be on a "detached HEAD" on the wiki repository - this is not a problem, 
 - Check the [git docs](https://git-scm.com/book/en/v2/Git-Tools-Submodules) for how to use it with git command line.
 - In Sourcetree, it shows up on the right side and opens as another tab:
   ![Sourcetree](https://user-images.githubusercontent.com/25965766/213574381-410834ad-14fa-4158-897d-3b1c90773b75.png)
+
+## Version Control
+### Main Branch
+The main branch cannot be pushed directly; branch protection rules require it to pass our review process. When a group member is finished with their branch, they can submit their work for review via a pull request, which requires a manual code review before it is merged. This will allow it to be checked for style concerns and ensure that bugs and other related issues are prevented from reaching the main branch.
+
+### Feature Branches
+Branches that are not the main branch are feature branches, where members can freely alter code without having to worry about causing issues with the main branch or other members.
+
+### Pull Request
+When implementing a new feature, create a new branch with the name of the feature and implement it. After committing and pushing the changes, create a `Pull Request` to merge the branch to the main branch. Members need to thoroughly go over the changes to prevent further issues and merge the branch. 
