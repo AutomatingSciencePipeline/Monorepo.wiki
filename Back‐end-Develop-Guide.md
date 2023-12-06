@@ -3,11 +3,7 @@
 > TODO: put in general guidelines for back-end
 
 ### Docker Containers and Images
-REPOSITORY                    TAG       IMAGE ID       CREATED         SIZE
-glados-project-app-backend    latest    e3b07f6bce69   42 hours ago    1.17GB
-glados-project-app-frontend   latest    218a04d63a77   8 weeks ago     1.96GB
-mongo                         latest    5acb2131d51f   4 days ago      757MB
-mongo-express                 latest    2d2fb2cabc8f   2 years ago     136MB
+There are four docker containers (glados-backend, glados-frontend, glados-mongodb, glados-DEVONLY-mongodb-express) and four docker images (glados-project-app-backend, glados-project-app-frontend, mongo, mongo-express).
 
 ### DockerFile
 Once you make changes to your DockerFile (which is backend.Dockerfile), you need to rebuild the docker image.
