@@ -9,6 +9,7 @@ There are four docker containers (glados-backend, glados-frontend, glados-mongod
 Once you make changes to your DockerFile (which is backend.Dockerfile), you need to rebuild the docker image.
 
 Locate to `MonoRepo/apps/backend` and execute this command:
+
 `docker build -t glados-backend:latest -f backend.Dockerfile .`
 
 Check if the images are up to date:
