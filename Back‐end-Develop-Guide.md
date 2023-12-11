@@ -10,10 +10,13 @@ Once you make changes to your DockerFile (which is backend.Dockerfile), you need
 
 Locate to `MonoRepo/apps/backend` and execute this command:
 
-`docker build -t glados-backend:latest -f backend.Dockerfile .`
+`docker build -t glados-project-app-backend:latest -f backend.Dockerfile .`
 
 Check if the images are up to date:
 `docker images`
+
+If you created a wrong image, if you want to remove an image:
+`docker image rm (id of the image)`
 
 ### Accessing Docker Container
 There are three ways to access the running docker container:
