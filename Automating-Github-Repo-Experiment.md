@@ -24,5 +24,5 @@ Updated on 12/11/2023
 * [Back-end] GLADOS runs experiment
 
 
-## Evo-devo-nkfl-core
-Currently we are using [evo-devo-nkfl-core](https://github.com/rhit-easy-lab/evo-devo-nkfl-core.git)
+## Current Progress
+* Currently we are using [evo-devo-nkfl-core](https://github.com/rhit-easy-lab/evo-devo-nkfl-core.git) as our sample github repository.
