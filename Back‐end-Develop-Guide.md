@@ -27,6 +27,10 @@
 * Images are used for distribution and deployment. They serve as a blueprint for creating containers.
 * Containers are the execution environment for a specific application and its dependencies.
 
+
+### Repositories
+* Like Github repositories, Docker also has a repository but we do not upload images to the repository when we are developing.
+
 ## Working on GLADOS
 
 ### Docker Containers and Images
