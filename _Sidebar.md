@@ -18,6 +18,7 @@
 * [Repository Guide](./Repository-Guide)
 * [Front-end Develop Guide](./Front%E2%80%90end-Develop-Guide)
 * [Back-end Develop Guide](./Back%E2%80%90end-Develop-Guide)
+* [Automating Github Repo Experiment](./Automating-Github-Repo-Experiment)
 * [Testing](./Testing)
 * [GLADOS Server Maintenance](./Connecting-To-Glados)
 * [Assorted Troubleshooting Info](./AssortedTroubleshooting)
