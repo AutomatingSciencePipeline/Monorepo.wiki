@@ -3,6 +3,7 @@ Updated on 12/11/2023
 
 ## Current Goal of Automating Github Experiment
 * [Front-end] User enters github url on the website
+* [Back-end] GLADOS checks if the github repo is cloneable
 * [Back-end] GLADOS checks if the github has already been cloned
 * [Back-end] If not, GLADOS creates a Docker image based on the cloned repo url
 * [Front-end] User chooses which image to create the container
@@ -13,6 +14,7 @@ Updated on 12/11/2023
 (Assuming that distributed systems are working..)
 
 * [Front-end] User enters github url on the website
+* [Back-end] GLADOS checks if the github repo is cloneable
 * [Back-end] GLADOS checks if the github has already been cloned (via MongoDB)
 * [Back-end] If not, GLADOS creates a Docker image based on the cloned repo url
 > Refer to this [link](https://docs.docker.com/engine/reference/commandline/build/#git-repositories)
@@ -26,3 +28,5 @@ Updated on 12/11/2023
 
 ## Current Progress
 * Currently we are using [evo-devo-nkfl-core](https://github.com/rhit-easy-lab/evo-devo-nkfl-core.git) as our sample github repository.
+* [Front-end] Created a button `Github Experiment` modal to input and alerts for un-cloneable urls
+* [Back-end] Trying to check if the github repo is cloneable by using subprocess in python
