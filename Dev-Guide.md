@@ -72,6 +72,7 @@ and will also attempt to update python and node packages for you.
 3. Run `bash dev-install.sh` and follow any GUIs or prompts that it makes in the setup process.
     - This could involve **re-opening the shell (to refresh env vars) and running the script again,**
       uninstalling programs you already have installed, or restarting your computer.
+    - If you run into permission issues when installing pyenv, run `powershell Set-ExecutionPolicy -ExecutionPolicy RemoteSigned`
 4. Open up Docker Desktop, then click the gear icon in the top right to access the settings.
    - Ensure "Use the WSL 2 based engine" option is checked.
    - If it isn't, check it, then follow [these directions](https://www.digitalcitizen.life/how-add-or-remove-unwanted-windows-features-programs-or-apps/) to navigate enable the "Windows Subsystem for Linux" Windows Feature if it is not already enabled. Restart your computer, then open Docker Desktop again and follow any prompts it gives you to finish WSL setup.
