@@ -93,7 +93,7 @@ and will also attempt to update python and node packages for you.
    ![Don't Open in Container](https://i.imgur.com/6MooVaJ.png)
 8. Configure the python interpreter via Ctrl+Shift+P `Python: Select Interpreter` and pick `Use Python from 'python.defaultInterpreterPath' setting`
    - Remember, you must have ran the dev-install script (which creates the venv this points to) for this Python install to exist
-   - If this doesn't show up, you don't have the python extension installed. Go back to step 5.
+   - If this doesn't show up, you don't have the Pylint extension installed. Go back to step 5 and make sure you have the other extensions installed.
 9. Make sure the frontend linter is working
    - If the linter isn't working, your editor will not report the errors that the CI will be complain about later down the line.
    - In order to test this, we'll introduce a syntax error and make sure that it reports it as a problem. You can undo this change after you're done.
