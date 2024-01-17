@@ -216,3 +216,13 @@ If you make modifications to the development container setup (usually just the `
 This might delete some files if you aren't careful, so make a copy or commit/stash them first. Since the git repository is a level above each service's container, you can rebuild one container without affecting others, or deleting source file changes in another service's container.
 
 </details>
+
+## Troubleshooting
+While starting up the containers, you might run into this type of error : 
+`docker: Error response from daemon: Ports are not available: exposing port TCP 0.0.053 -> 0.0.0.0 listen tcp 0.0.0.53: bind: address already in use.`
+
+If so, try `netstat -ano | find "3000"` to find PIDs that is using port 3000.
+
+If you find the PID, execute `taskkill /F /PID 2844` (Change 2844 to your pid from the previous result)
+
+And then try starting the containers again.
