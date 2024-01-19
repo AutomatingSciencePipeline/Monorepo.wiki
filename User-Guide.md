@@ -24,6 +24,18 @@ You might encounter a permissions error on Windows
 mentioning not being part of the docker-users group.
 Directions to fix that can be found [here](https://icij.gitbook.io/datashare/faq-errors/you-are-not-allowed-to-use-docker-you-must-be-in-the-docker-users-group-.-what-should-i-do).
 
+### WSL
+
+To get Docker to work properly, its likely that you will need to install WSL.
+In Bash, run
+
+```bash
+wsl --install ubuntu
+```
+
+This may fail for Windows. In this case, check that virtualization is enabled in the BIOS.
+In this case follow the guide [here](https://learn.microsoft.com/en-us/windows/wsl/troubleshooting#error-0x80370102-the-virtual-machine-could-not-be-started-because-a-required-feature-is-not-installed)
+
 ### Retrieve the Code
 
 In a location of your choice in a drive with at least 1 GB of free space,
