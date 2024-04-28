@@ -13,23 +13,27 @@
 * A container is a running instance of a Docker image.
 * It encapsulates an application and its dependencies, isolating it from the host system and other containers.
 * Containers are portable and can run consistently across different environments, thanks to the encapsulated nature of Docker images.
-* Key Differences:
 
-### Stateless vs. Stateful
+### Key Differences between Images and Containers
+
+#### Stateless vs. Stateful
+
 * Images are stateless and immutable. Once built, they don't change.
-* Containers are a running, writable instance of an image. They can be stateful, as they can have data and configurations that change during runtime.
+* Containers are a running, writable instance of an image. They are stateful, as they can have data and configurations that change during runtime.
 
-### Build vs. Runtime
+#### Build vs. Runtime
+
 * Images are built-time constructs. You create or update them by writing a Dockerfile and running the docker build command.
 * Containers are runtime entities. They are created from images and run using the docker run command.
 
-### Purpose
+#### Purpose
+
 * Images are used for distribution and deployment. They serve as a blueprint for creating containers.
 * Containers are the execution environment for a specific application and its dependencies.
 
+### Container Repositories
 
-### Repositories
-* Like Github repositories, Docker also has a repository but we do not upload images to the repository when we are developing.
+Like Github repositories, Docker also has a repository but we do not upload images to the repository when we are developing.
 
 ## Working on GLADOS
 
